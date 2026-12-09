@@ -1,0 +1,2429 @@
+{
+  "exported_at": "2026-12-09T16:28:33Z",
+  "policy": {
+    "tier1_cutoff": 82,
+    "tier2_cutoff": 55,
+    "weight_revenue": 25,
+    "weight_legacy_debt": 25,
+    "weight_gcp_ai": 25,
+    "weight_exec_trigger": 25,
+    "updated_at": "2026-12-09T15:59:02Z"
+  },
+  "runs": [
+    {
+      "id": "d63269ab-206c-43b9-8833-a1e2ca9f3612",
+      "created_at": "2026-12-09T16:00:42Z",
+      "source_mode": "inbound_webhook",
+      "trigger_source": "inbound_webhook",
+      "company_name": "Personal",
+      "domain": "gmail.com",
+      "contact_name": "Alex Rivera",
+      "contact_email": "alex.student@gmail.com",
+      "contact_title": "Computer Science Student",
+      "is_disqualified": true,
+      "disqualification_reason": "Personal/free email domain (gmail.com) fails $1B+ enterprise ICP gate.",
+      "sec_data": {
+        "matched": false,
+        "cik": null,
+        "official_name": null,
+        "ticker": null,
+        "sic_description": null,
+        "revenue_usd_billions": null,
+        "revenue_usd_exact": null,
+        "revenue_period_end": null,
+        "revenue_tag": null,
+        "latest_10k_url": null,
+        "latest_10k_date": null,
+        "recent_filings": [],
+        "note": "Skipped by non-ICP fast gate."
+      },
+      "estimated_revenue_usd_billions": null,
+      "signals": [],
+      "executive_brief": {
+        "so_what": "Inbound lead automatically disqualified at ingress: Personal/free email domain (gmail.com) fails $1B+ enterprise ICP gate.",
+        "why_now": "Fast-gated in under 2 seconds without spending SEC, Tavily, or LLM credits.",
+        "buying_committee_roles": [
+          "Automated Marketing Nurture"
+        ],
+        "tailored_opener": "Thank you for your interest in Techolution. We have added you to our public enterprise AI engineering resource library."
+      },
+      "score_breakdown": {
+        "total_score": 5,
+        "tier": "Tier 3 (Disqualified \u2014 Non-ICP)",
+        "routing_queue": "Automated Marketing Nurture",
+        "recommended_play": "Auto-Disqualify / Nurture",
+        "components": [
+          {
+            "key": "revenue_icp",
+            "label": "Revenue ICP Fit",
+            "points": 5,
+            "max_points": 25,
+            "rationale": "Personal/free email domain (gmail.com) fails $1B+ enterprise ICP gate."
+          },
+          {
+            "key": "legacy_debt",
+            "label": "Legacy Debt / AppMod.AI",
+            "points": 0,
+            "max_points": 25,
+            "rationale": "Heavy SEC/web collection skipped by non-ICP fast gate."
+          },
+          {
+            "key": "gcp_ai",
+            "label": "GCP Cloud & AI",
+            "points": 0,
+            "max_points": 25,
+            "rationale": "Skipped by deterministic non-ICP ingress gate."
+          },
+          {
+            "key": "buying_trigger",
+            "label": "Buying Window / Exec",
+            "points": 0,
+            "max_points": 25,
+            "rationale": "Inbound profile routed out of Enterprise AE queue to protect speed-to-lead SLA."
+          }
+        ]
+      },
+      "hubspot_sync": {
+        "mode": "dry_run",
+        "company_action": "skipped_non_icp",
+        "hubspot_company_id": null,
+        "hubspot_company_url": null,
+        "contact_action": "dry_run_upsert",
+        "hubspot_contact_id": null,
+        "hubspot_contact_url": null,
+        "associated": false,
+        "properties_written": {},
+        "contact_properties_written": {
+          "email": "alex.student@gmail.com",
+          "revops_lead_status": "Disqualified - Non-ICP",
+          "revops_routing_queue": "Automated Marketing Nurture",
+          "firstname": "Alex",
+          "lastname": "Rivera",
+          "jobtitle": "Computer Science Student"
+        },
+        "synced_at": "2026-12-09T16:00:42Z",
+        "error": null
+      },
+      "slack_alert": {
+        "mode": "dry_run",
+        "sent": false,
+        "reason": "Suppressed: Disqualified non-ICP lead routed to Marketing Nurture.",
+        "http_status": null,
+        "payload": null,
+        "sent_at": null
+      },
+      "telemetry": {
+        "latency_ms": 1439,
+        "collector_latency_ms": 0,
+        "llm_latency_ms": 0,
+        "verified_citations_count": 0,
+        "dropped_unverified_count": 0,
+        "dropped_stale_count": 0,
+        "collected_urls_count": 0,
+        "prompt_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "gemini_cost_usd": 0.0,
+        "tavily_cost_usd": 0.0,
+        "estimated_cost_usd": 0.0,
+        "model_used": null,
+        "fast_gated": true,
+        "cached": false
+      },
+      "collected_sources": []
+    },
+    {
+      "id": "20a22a36-d623-4863-be79-ddbecd4666b0",
+      "created_at": "2026-12-09T16:00:33Z",
+      "source_mode": "target_account",
+      "trigger_source": "batch_reprocess",
+      "company_name": "HubSpot",
+      "domain": "hubspot.com",
+      "contact_name": null,
+      "contact_email": null,
+      "contact_title": null,
+      "is_disqualified": false,
+      "disqualification_reason": null,
+      "sec_data": {
+        "matched": true,
+        "cik": "0001404655",
+        "official_name": "HUBSPOT INC",
+        "ticker": "HUBS",
+        "sic_description": "Services-Prepackaged Software",
+        "revenue_usd_billions": 3.13,
+        "revenue_usd_exact": 3131266000,
+        "revenue_period_end": "2025-12-31",
+        "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_10k_url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/hubs-20251231.htm",
+        "latest_10k_date": "2026-02-11",
+        "recent_filings": [
+          {
+            "form": "8-K",
+            "filing_date": "2026-11-12",
+            "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526457055/d77303d8k.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-11-04",
+            "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526447249/hubs-20261104.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "10-K",
+            "filing_date": "2026-02-11",
+            "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/hubs-20251231.htm",
+            "description": "10-K"
+          }
+        ],
+        "note": null
+      },
+      "estimated_revenue_usd_billions": 3.13,
+      "signals": [
+        {
+          "category": "financial_scale",
+          "title": "HubSpot Annual Revenue",
+          "evidence_snippet": "HubSpot reported revenue of 3.13 billion for the period ending 2025-12-31.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/hubs-20251231.htm",
+          "source_domain": "sec.gov",
+          "date": "2026-02-11",
+          "confidence": "high"
+        },
+        {
+          "category": "gcp_cloud",
+          "title": "Strategic Partnership with Google Cloud",
+          "evidence_snippet": "HubSpot announced it has expanded its long-standing partnership with Google by adopting Google Cloud to expand its international cloud infrastructure.",
+          "source_url": "https://www.hubspot.com/company-news/hubspot-announces-strategic-partnership-with-google-cloud",
+          "source_domain": "hubspot.com",
+          "date": null,
+          "confidence": "high"
+        },
+        {
+          "category": "ai_initiative",
+          "title": "HubSpot Gemini Integration",
+          "evidence_snippet": "Your HubSpot data, now inside Gemini. Pull up contacts, deals, or companies, then ask Gemini to draft contextual follow-up emails.",
+          "source_url": "https://www.hubspot.com/ai-tools",
+          "source_domain": "hubspot.com",
+          "date": null,
+          "confidence": "high"
+        },
+        {
+          "category": "exec_trigger",
+          "title": "Leadership of Product and Engineering Strategy",
+          "evidence_snippet": "Duncan Lennox is the president of product at HubSpot, where he is responsible for the HubSpot product portfolio and leads Engineering, Product, UX, Next Bets, and IT & Security.",
+          "source_url": "https://www.hubspot.com/company/management/duncan-lennox",
+          "source_domain": "hubspot.com",
+          "date": null,
+          "confidence": "high"
+        },
+        {
+          "category": "exec_trigger",
+          "title": "CTO Engineering and Technical Strategy",
+          "evidence_snippet": "Whitney Sorenson is the chief technology officer of HubSpot, where he is responsible for leading HubSpot's engineering teams and technical strategy.",
+          "source_url": "https://www.hubspot.com/company/management/whitney-sorenson",
+          "source_domain": "hubspot.com",
+          "date": null,
+          "confidence": "high"
+        }
+      ],
+      "executive_brief": {
+        "so_what": "HubSpot generated 3.13 billion in annual revenue while expanding its international cloud infrastructure on Google Cloud. We provide joint Google Cloud and Gemini Enterprise delivery to scale your existing AI integrations. Our team accelerates the deployment of Vertex AI capabilities to enhance your product portfolio.",
+        "why_now": "The recent expansion of your Google Cloud infrastructure provides a direct path to scale Gemini Enterprise features across your global engineering operations.",
+        "buying_committee_roles": [
+          "President of Product",
+          "Chief Technology Officer",
+          "VP of Engineering",
+          "Head of IT and Security"
+        ],
+        "tailored_opener": "I am interested in how your team is scaling Gemini integrations following your recent Google Cloud infrastructure expansion. Do you have time to discuss accelerating your Vertex AI roadmap?"
+      },
+      "score_breakdown": {
+        "total_score": 70,
+        "tier": "Tier 2 (Warm)",
+        "routing_queue": "SDR Outbound Sequence",
+        "recommended_play": "Google Cloud / Gemini Enterprise FSR Co-Sell",
+        "components": [
+          {
+            "key": "revenue_icp",
+            "label": "Revenue ICP Fit",
+            "points": 20,
+            "max_points": 25,
+            "rationale": "Verified $3.13B annual revenue meets $1B+ enterprise ICP."
+          },
+          {
+            "key": "legacy_debt",
+            "label": "Legacy Debt / AppMod.AI",
+            "points": 0,
+            "max_points": 25,
+            "rationale": "No verified mainframe, COBOL, or legacy ERP modernization signal detected."
+          },
+          {
+            "key": "gcp_ai",
+            "label": "GCP Cloud & AI",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Multi-signal Google Cloud + AI momentum (1 GCP, 1 AI verified)."
+          },
+          {
+            "key": "buying_trigger",
+            "label": "Buying Window / Exec",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Active CTO/CIO/AI leadership mandate + 2025/2026 transformation catalyst (2 leadership citations)."
+          }
+        ]
+      },
+      "hubspot_sync": {
+        "mode": "dry_run",
+        "company_action": "dry_run_upsert",
+        "hubspot_company_id": null,
+        "hubspot_company_url": null,
+        "contact_action": null,
+        "hubspot_contact_id": null,
+        "hubspot_contact_url": null,
+        "associated": false,
+        "properties_written": {
+          "name": "HUBSPOT INC",
+          "domain": "hubspot.com",
+          "revops_icp_score": 70,
+          "revops_tier": "Tier 2 (Warm)",
+          "revops_recommended_play": "Google Cloud / Gemini Enterprise FSR Co-Sell",
+          "revops_signal_summary": "HubSpot generated 3.13 billion in annual revenue while expanding its international cloud infrastructure on Google Cloud. We provide joint Google Cloud and Gemini Enterprise delivery to scale your existing AI integrations. Our team accelerates the deployment of Vertex AI capabilities to enhance your product portfolio.",
+          "revops_buying_hook": "I am interested in how your team is scaling Gemini integrations following your recent Google Cloud infrastructure expansion. Do you have time to discuss accelerating your Vertex AI roadmap?",
+          "revops_last_enriched_at": "2026-12-09T16:00:41Z",
+          "annualrevenue": "3131266000",
+          "industry": "INFORMATION_TECHNOLOGY_AND_SERVICES"
+        },
+        "contact_properties_written": {},
+        "synced_at": "2026-12-09T16:00:41Z",
+        "error": null
+      },
+      "slack_alert": {
+        "mode": "dry_run",
+        "sent": false,
+        "reason": "Score 70/100 below active Tier-1 threshold (>= 82).",
+        "http_status": null,
+        "payload": null,
+        "sent_at": null
+      },
+      "telemetry": {
+        "latency_ms": 9383,
+        "collector_latency_ms": 4250,
+        "llm_latency_ms": 3748,
+        "verified_citations_count": 5,
+        "dropped_unverified_count": 0,
+        "dropped_stale_count": 0,
+        "collected_urls_count": 13,
+        "prompt_tokens": 4715,
+        "output_tokens": 828,
+        "total_tokens": 5543,
+        "gemini_cost_usd": 0.000803,
+        "tavily_cost_usd": 0.02,
+        "estimated_cost_usd": 0.020803,
+        "model_used": "gemini-3.1-flash-lite",
+        "fast_gated": false,
+        "cached": false
+      },
+      "collected_sources": [
+        {
+          "bucket": "exec_trigger",
+          "title": "What is a Chief AI Officer and Does Your Startup Need One?",
+          "url": "https://www.hubspot.com/startups/ai-in-gtm-report/chief-ai-officer",
+          "domain": "hubspot.com",
+          "snippet": "# What is a Chief AI Officer, and Does Your Startup Need One?\n## Defining the chief AI officer role\n* Research AI and AI tools\n* Develop and oversee an AI strategy for a business\n* Oversee AI implementation and training within the company\n* Ensure AI complies with the law\n* Manage AI-related cybersecurity\n* Develop and oversee ethics for AI usage\n* Develop an AI usage policy for the company\n* Lead on talent acquisition for AI\n* Track KPIs to measure AI performance and ROI\n* Manage AI adoption and usage across departments [...] \n\n### CAIO vs. CIO vs. CTO\n",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "\u5c07 HubSpot \u9023\u63a5\u5230 Google BigQuery",
+          "url": "https://knowledge.hubspot.com/zh-tw/integrations/connect-hubspot-to-google-bigquery",
+          "domain": "knowledge.hubspot.com",
+          "snippet": "# \u5c07 HubSpot \u9023\u63a5\u5230 Google BigQuery\n#### \u53ef\u642d\u914d\u4e0b\u5217\u4efb\u4f55\u8a02\u95b1\u4f7f\u7528\uff0c\u9664\u975e\u53e6\u6709\u8a3b\u660e\uff1a\n*   Data Hub  Enterprise\n*  \u90e8\u5206\u529f\u80fd\u9700\u8981 HubSpot \u9ede\u6578\n\u5c07 Google BigQuery \u4e2d\u7684\u8cc7\u6599\u8207 HubSpot CRM \u7269\u4ef6\uff08\u4f8b\u5982\u806f\u7d61\u4eba\u3001\u516c\u53f8\u3001\u5546\u6a5f\u3001\u95dc\u806f\u95dc\u4fc2\uff09\u4ee5\u53ca\u60a8\u5e33\u6236\u4e2d\u7684\u5176\u4ed6\u8cc7\u6599\u9032\u884c\u540c\u6b65\u3002\n\n\u4ee5\u4e0b\u5404\u7bc0\u5c07\u5f15\u5c0e\u60a8\u5b8c\u6210 Google BigQuery \u61c9\u7528\u7a0b\u5f0f\u7684\u6388\u6b0a\u6d41\u7a0b\uff0c\u4e26\u8a2d\u5b9a Google Cloud \u5e33\u6236\u8207 HubSpot \u4e4b\u9593\u7684\u540c\u6b65\u8a2d\u5b9a\u3002\n\n\u9700\u8981\u6b0a\u9650 \u60a8\u5fc5\u9808\u662f HubSpot \u5e33\u6236\u4e2d\u7684\u300c\u8d85\u7d1a\u7ba1\u7406\u54e1\u300d\uff0c\u624d\u80fd\u5b89\u88dd\u6b64\u6574\u5408\u529f\u80fd\u3002\n\n## \u9023\u7dda\u4e26\u8a2d\u5b9a Google BigQuery \u6574\u5408\u529f\u80fd\n\n\u82e5\u8981\u5c07\u60a8\u7684 Google BigQuery \u5e33\u6236\u9023\u7dda\u81f3 HubSpot\uff1a\n1. \u5728\u4f60\u7684 HubSpot \u5e33\u6236\u4e2d\uff0c\u9ede\u64ca\u9802\u7aef\u5c0e\u89bd\u5217\u4e2d\u7684\u300cMarketplace \u5716\u793a\u300d\uff0c\u7136\u5f8c\u9078\u53d6\u300cHubSpot Marketplace\u300d\u3002\n2. \u9ede\u64ca\u641c\u5c0b\u6b04\u4e26\u8f38\u5165\u300cGoogle BigQuery\u300d\u3002\n3. \u5728 \u5217\u8868\u9801\u9762\u4e0a \u9ede\u9078\u300cGoogle BigQuery \u300d\u3002\n4. \u9ede\u64ca\u300c\u5b89\u88dd\u300d\u3002\n5. \u9ede\u64ca\u300c\u7e7c\u7e8c\u8a2d\u5b9a\u300d\u3002 [...] \n### \u5c07 Google BigQuery \u8cc7\u6599\u540c\u6b65\u81f3\u60a8\u7684 H",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Your HubSpot context in every AI tool | HubSpot",
+          "url": "https://www.hubspot.com/ai-tools",
+          "domain": "hubspot.com",
+          "snippet": "# AI that actually understands your business\nUse the HubSpot connector for ChatGPT to get quick answers and deep insights. Take light actions to create and update CRM records, and log activities, all from the chat window.\n\nYour HubSpot data, now inside Gemini. Pull up contacts, deals, or companies, then ask Gemini to draft contextual follow-up emails and notes you can action back in HubSpot.\n\nYour HubSpot context, now in Microsoft Copilot. Ask questions, explore data, and get answers without leaving the workflows your teams already know.",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "10 Hubspot Executives & Org Chart | Clay",
+          "url": "https://www.clay.com/fr/dossier/hubspot-executives",
+          "domain": "clay.com",
+          "snippet": "# 1) Dharmesh Shah\nDharmesh Shah, the Co-Founder, CTO, and Director at HubSpot, plays a pivotal role in shaping the company's technological vision and strategy. He is responsible for overseeing the development and implementation of innovative solutions that drive HubSpot's growth. [...] \n# 6) Whitney Sorenson\nWhitney Sorenson, the Chief Technology Officer at HubSpot, is responsible for driving the company's technological vision and strategy. With expertise in software engineering and platform infrastructure, Sorenson oversees the development and implemen",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "HubSpot Announces Strategic Partnership with Google Cloud, Further Fueling the Growth of the HubSpot CRM",
+          "url": "https://www.hubspot.com/company-news/hubspot-announces-strategic-partnership-with-google-cloud",
+          "domain": "hubspot.com",
+          "snippet": "HubSpot announced today that it has expanded its long-standing partnership with Google by adopting Google Cloud to expand its international cloud infrastructure. In addition to providing increased data security for HubSpot customers, the new partnership will also allow the company to invest more in its current Google Cloud product integrations and accelerate the growth of HubSpot\u2019s Free CRM.\n\nGoogle_Illustration_Sprocket.png [...] \u201cOur choice to use Google Cloud for our international cloud infrastructure is an investment in best-in-class technologies to ",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Enterprise generative AI tools that actually work",
+          "url": "https://blog.hubspot.com/marketing/enterprise-generative-ai-tools?roistat_visit=2540962",
+          "domain": "blog.hubspot.com",
+          "snippet": "# How to Choose the Right Enterprise Gen AI Tool\n## Cross-Functional Platforms\nGemini integrates across Google Workspace, providing AI capabilities in Docs, Sheets, Gmail, and Meet. The enterprise version includes data governance controls, admin oversight, and the ability to ground responses in your organization's Google Drive content.\n\nBest for: Organizations using Google Workspace as their primary productivity platform who need enterprise controls around AI usage. [...] \n# How to Integrate a Gen AI Platform With Your Enterprise Tech Stack\n## 3. Establi",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Whitney Sorenson | HubSpot Chief Technology Officer",
+          "url": "https://www.hubspot.com/company/management/whitney-sorenson",
+          "domain": "hubspot.com",
+          "snippet": "Whitney Sorenson is the chief technology officer of HubSpot, where he is responsible for leading HubSpot\u2019s engineering teams and technical strategy. [...] Prior to his role as CTO, Whitney was the chief architect at HubSpot, where he led HubSpot's infrastructure team and helped build a modern, scalable platform to move fast while deploying hundreds of services and products. Whitney has worked for startups and big companies alike but has always focused on building teams and developing innovative web technologies that deliver value to customers by creating",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "HubSpot Announces Strategic Partnership with Google Cloud, Further Fueling the Growth of the HubSpot CRM",
+          "url": "https://www.hubspot.com/partner-news/strategic-partnership-with-google-cloud",
+          "domain": "hubspot.com",
+          "snippet": "# HubSpot Announces Strategic Partnership with Google Cloud, Further Fueling the Growth of the HubSpot CRM\nHubSpot announced today that it has expanded its long-standing partnership with Google by adopting Google Cloud to expand its international cloud infrastructure. In addition to providing increased data security for HubSpot customers, the new partnership will also allow the company to invest more in its current Google Cloud product integrations and accelerate the growth of HubSpot\u2019s Free CRM. [...] \u201cOur choice to use Google Cloud for our internationa",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Enterprise generative AI tools that actually work",
+          "url": "https://blog.hubspot.com/marketing/enterprise-generative-ai-tools",
+          "domain": "blog.hubspot.com",
+          "snippet": "# Enterprise generative AI tools that actually work\n## How to Integrate a Gen AI Platform With Your Enterprise Tech Stack\n### 3. Establish data governance before deployment.\nSet clear policies for what data AI systems can access, how outputs should be reviewed before reaching customers, and who can use different AI capabilities. Implement technical controls including role-based access that mirrors existing CRM permissions, data masking for sensitive fields like payment information, audit logging for all AI interactions, and retention policies for prompts",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Duncan Lennox | Chief Product & Technology Officer",
+          "url": "https://www.hubspot.com/company/management/duncan-lennox",
+          "domain": "hubspot.com",
+          "snippet": "Duncan Lennox is the president of product at HubSpot, where he is responsible for the HubSpot product portfolio and leads Engineering, Product, UX, Next Bets, and IT & Security, in service of our mission to help millions of organizations grow.\n\nPrior to HubSpot, Duncan held multiple roles at Google and Amazon Web Services, most recently GM for the Applied AI team in Google Cloud, which builds conversational and agentic AI enterprise applications. [...] Previous roles at Google included leading Ads Privacy and Safety, as well as Reliability Engineering fo",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "d897c43e-b6e6-4899-ba54-b25298ee67dd",
+      "created_at": "2026-12-09T16:00:18Z",
+      "source_mode": "target_account",
+      "trigger_source": "batch_reprocess",
+      "company_name": "Truist Financial",
+      "domain": "truist.com",
+      "contact_name": null,
+      "contact_email": null,
+      "contact_title": null,
+      "is_disqualified": false,
+      "disqualification_reason": null,
+      "sec_data": {
+        "matched": true,
+        "cik": "0000092230",
+        "official_name": "TRUIST FINANCIAL CORP",
+        "ticker": "TFC",
+        "sic_description": "National Commercial Banks",
+        "revenue_usd_billions": 24.54,
+        "revenue_usd_exact": 24542000000,
+        "revenue_period_end": "2025-12-31",
+        "revenue_tag": "InterestAndDividendIncomeOperating",
+        "latest_10k_url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000030/tfc-20251231.htm",
+        "latest_10k_date": "2026-02-24",
+        "recent_filings": [
+          {
+            "form": "8-K",
+            "filing_date": "2026-10-16",
+            "url": "https://www.sec.gov/Archives/edgar/data/92230/000119312526423384/d186531d8k.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-10-16",
+            "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000108/tfc-20261016.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "10-K",
+            "filing_date": "2026-02-24",
+            "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000030/tfc-20251231.htm",
+            "description": "10-K"
+          }
+        ],
+        "note": null
+      },
+      "estimated_revenue_usd_billions": 24.54,
+      "signals": [
+        {
+          "category": "financial_scale",
+          "title": "Truist Financial Corporation Annual Revenue",
+          "evidence_snippet": "Truist Financial Corp. reported revenue of 24.54 billion for the period ending 2025-12-31.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000030/tfc-20251231.htm",
+          "source_domain": "sec.gov",
+          "date": "2026-02-24",
+          "confidence": "high"
+        },
+        {
+          "category": "ai_initiative",
+          "title": "Full Deployment of AI Call Summaries",
+          "evidence_snippet": "Truist Financial Corp. announced the full deployment of AI Call Summaries across its care centers, using generative AI to automatically convert client conversations into concise, structured summaries.",
+          "source_url": "https://ir.truist.com/2026-09-09-Truist-advances-AI-to-create-more-meaningful-client-interactions",
+          "source_domain": "ir.truist.com",
+          "date": "2026-09-09",
+          "confidence": "high"
+        },
+        {
+          "category": "ai_initiative",
+          "title": "Truist Assist AI Performance Metrics",
+          "evidence_snippet": "Truist Assist handled more than 12.5 million requests from 2023 to March 2026, over 9 million end-to-end by AI, and nearly 2 million in 2Q26 alone.",
+          "source_url": "https://www.bankingnewsai.com/banks/truist",
+          "source_domain": "bankingnewsai.com",
+          "date": null,
+          "confidence": "high"
+        },
+        {
+          "category": "exec_trigger",
+          "title": "CEO AI Strategy Mandate",
+          "evidence_snippet": "Truist treats AI as a real operating lever (CEO Bill Rogers, April 17, 2026) after years spent integrating BB&T and SunTrust.",
+          "source_url": "https://www.bankingnewsai.com/banks/truist/ai-strategy",
+          "source_domain": "bankingnewsai.com",
+          "date": "2026-04-17",
+          "confidence": "high"
+        },
+        {
+          "category": "exec_trigger",
+          "title": "Leadership Appointments under CEO Mike Lyons",
+          "evidence_snippet": "AFCO, an insurance premium finance business, is the latest noncore lending segment that will get axed as part of a bankwide review being led by new CEO Mike Lyons.",
+          "source_url": "https://www.americanbanker.com/news/the-truist-cio-is-34-on-the-most-innovative-people-in-finance-ranking",
+          "source_domain": "americanbanker.com",
+          "date": null,
+          "confidence": "high"
+        }
+      ],
+      "executive_brief": {
+        "so_what": "Truist Financial manages 24.54 billion in annual revenue and has successfully scaled Truist Assist to handle over 9 million end-to-end AI requests. We provide fixed-bid production enterprise AI automation to expand these capabilities beyond call summaries into core operational workflows. This approach aligns with the CEO mandate to treat AI as a primary operating lever.",
+        "why_now": "CEO Mike Lyons is currently conducting a bankwide review to optimize noncore segments and improve operational efficiency. This creates a window to transition from pilot AI projects to full-scale production automation.",
+        "buying_committee_roles": [
+          "Chief Technology Officer",
+          "Chief Information Officer",
+          "Head of Digital Banking",
+          "Chief Operating Officer"
+        ],
+        "tailored_opener": "Truist Assist has already processed over 9 million end-to-end AI requests. I would like to discuss how we can apply our fixed-bid production AI automation to scale these operational efficiencies across your broader business units."
+      },
+      "score_breakdown": {
+        "total_score": 76,
+        "tier": "Tier 2 (Warm)",
+        "routing_queue": "SDR Outbound Sequence",
+        "recommended_play": "Full Enterprise Automation (Custom Enterprise AI)",
+        "components": [
+          {
+            "key": "revenue_icp",
+            "label": "Revenue ICP Fit",
+            "points": 23,
+            "max_points": 25,
+            "rationale": "Verified $24.54B revenue ($10B-$49.9B Fortune 500 enterprise scale)."
+          },
+          {
+            "key": "legacy_debt",
+            "label": "Legacy Debt / AppMod.AI",
+            "points": 8,
+            "max_points": 25,
+            "rationale": "$25B traditional enterprise brownfield baseline (no direct COBOL/mainframe citation)."
+          },
+          {
+            "key": "gcp_ai",
+            "label": "GCP Cloud & AI",
+            "points": 20,
+            "max_points": 25,
+            "rationale": "Verified enterprise AI deployment momentum (3 AI cited; no direct GCP citation)."
+          },
+          {
+            "key": "buying_trigger",
+            "label": "Buying Window / Exec",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Active CTO/CIO/AI leadership mandate + 2025/2026 transformation catalyst (2 leadership citations)."
+          }
+        ]
+      },
+      "hubspot_sync": {
+        "mode": "dry_run",
+        "company_action": "dry_run_upsert",
+        "hubspot_company_id": null,
+        "hubspot_company_url": null,
+        "contact_action": null,
+        "hubspot_contact_id": null,
+        "hubspot_contact_url": null,
+        "associated": false,
+        "properties_written": {
+          "name": "TRUIST FINANCIAL CORP",
+          "domain": "truist.com",
+          "revops_icp_score": 76,
+          "revops_tier": "Tier 2 (Warm)",
+          "revops_recommended_play": "Full Enterprise Automation (Custom Enterprise AI)",
+          "revops_signal_summary": "Truist Financial manages 24.54 billion in annual revenue and has successfully scaled Truist Assist to handle over 9 million end-to-end AI requests. We provide fixed-bid production enterprise AI automation to expand these capabilities beyond call summaries into core operational workflows. This approach aligns with the CEO mandate to treat AI as a primary operating lever.",
+          "revops_buying_hook": "Truist Assist has already processed over 9 million end-to-end AI requests. I would like to discuss how we can apply our fixed-bid production AI automation to scale these operational efficiencies across your broader business units.",
+          "revops_last_enriched_at": "2026-12-09T16:00:28Z",
+          "annualrevenue": "24542000000",
+          "industry": "BANKING"
+        },
+        "contact_properties_written": {},
+        "synced_at": "2026-12-09T16:00:28Z",
+        "error": null
+      },
+      "slack_alert": {
+        "mode": "dry_run",
+        "sent": false,
+        "reason": "Score 76/100 below active Tier-1 threshold (>= 82).",
+        "http_status": null,
+        "payload": null,
+        "sent_at": null
+      },
+      "telemetry": {
+        "latency_ms": 11922,
+        "collector_latency_ms": 4364,
+        "llm_latency_ms": 6179,
+        "verified_citations_count": 5,
+        "dropped_unverified_count": 0,
+        "dropped_stale_count": 0,
+        "collected_urls_count": 15,
+        "prompt_tokens": 4555,
+        "output_tokens": 998,
+        "total_tokens": 5553,
+        "gemini_cost_usd": 0.000855,
+        "tavily_cost_usd": 0.02,
+        "estimated_cost_usd": 0.020855,
+        "model_used": "gemini-3.1-flash-lite",
+        "fast_gated": false,
+        "cached": false
+      },
+      "collected_sources": [
+        {
+          "bucket": "exec_trigger",
+          "title": "Truist AI Strategy 2026: 50+ Use Cases, Digital Teammates | BankingNewsAI",
+          "url": "https://www.bankingnewsai.com/banks/truist/ai-strategy",
+          "domain": "bankingnewsai.com",
+          "snippet": "# What is Truist's AI strategy?\nTruist treats AI as 'a real operating lever' (CEO Bill Rogers, April 17, 2026) after years spent integrating BB&T and SunTrust. It deployed more than 50 AI use cases in 2025 across fraud, digital engagement, call centres, wholesale banking and operations, and in November 2025 hired Pascal Belaud from Microsoft as chief AI and data officer under CIO Steve Hagerman. [...] \n# Who runs AI at Truist, and how is the work organised?\nAI sits in Steve Hagerman's organisation. Truist's newsroom titles him chief technology & operatio",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "BigQuery and Vertex AI Use Cases",
+          "url": "https://www.linkedin.com/top-content/artificial-intelligence/generative-ai-use-cases/bigquery-and-vertex-ai-use-cases",
+          "domain": "linkedin.com",
+          "snippet": "As financial institutions look to stay competitive in the digital age, Vertex AI offers a suite of transformative benefits: \ud83d\udca1 Personalized Customer Engagement With Vertex AI\u2019s advanced analytics and integration with BigQuery, banks can create hyper-personalized experiences for their customers. \ud83d\udca1 Enhanced Risk Management Rapid risk assessment is vital in banking. [...] Vertex AI enables financial institutions to analyze diverse data sources\u2014from transactional histories to behavioral insights\u2014to improve credit risk evaluations, detect fraud, and ensure reg",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Truist AI Strategy (2026): Use Cases, Leaders | BankingNewsAI",
+          "url": "https://www.bankingnewsai.com/banks/truist",
+          "domain": "bankingnewsai.com",
+          "snippet": "# How is Truist using AI?\n- Earnings decks put numbers on client-facing AI: Truist Assist handled more than 12.5 million requests from 2023 to March 2026, over 9 million end-to-end by AI, and nearly 2 million in 2Q26 alone (up 60% year on year); generative AI wrote 3.4 million care-centre call summaries in 1Q26. [...] \n# What has Truistdone on AI, and when?\nMid-table on AI-judged reputation\n  \n  [\\[30\\]](#src-30)\n  \n  A RepTrak study averaging scores across Claude, ChatGPT and Gemini gives Truist 42.6 out of 100, third of seven banks measured, behind All",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "The AI Revolution in Finance: Embracing Google Cloud Vertex AI",
+          "url": "https://www.linkedin.com/pulse/ai-revolution-finance-embracing-google-cloud-vertex-podvc",
+          "domain": "linkedin.com",
+          "snippet": "# The AI Revolution in Finance: Embracing Google Cloud Vertex AI\nFinancial Leadership is Transforming Businesses with Google Cloud Vertex AI\n\nAs the financial world evolves, CFOs are stepping into a new era of innovation, spearheaded by the capabilities of Generative AI. At the heart of this transformation is Google Cloud Vertex AI, a platform that's redefining the landscape for financial leaders committed to embracing technological advancements. Here\u2019s how Vertex AI is making waves: [...] \n1. Unparalleled Data Insights: With Google Cloud Vertex AI, CFOs",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Truist advances AI to create more meaningful client interactions",
+          "url": "https://www.prnewswire.com/news-releases/truist-advances-ai-to-create-more-meaningful-client-interactions-302872726.html",
+          "domain": "prnewswire.com",
+          "snippet": "# Truist advances AI to create more meaningful client interactions\n(NYSE: TFC) today announced the full deployment of AI Call Summaries across its care centers, using generative AI to automatically convert client conversations into concise, structured summaries within seconds. By handling the note-taking and post-call documentation automatically, the technology frees care center teammates to stay fully present with clients, resolve needs faster and deliver more personalized, informed service on every call. [...] Across Truist Care Centers, AI Call Summar",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "How Banks Are Preparing for AI Agents | Truist's Chief Privacy Officer | Recorded Live at AI4 2026",
+          "url": "https://www.youtube.com/watch?v=0wYScALIxI4",
+          "domain": "youtube.com",
+          "snippet": "# How Banks Are Preparing for AI Agents / Truist's Chief Privacy Officer / Recorded Live at AI4 2026\nWhether you're a Chief AI Officer, CIO, CTO, Chief Privacy Officer, risk executive, compliance leader, or enterprise technology professional, this episode offers practical lessons on deploying AI responsibly while maintaining trust and regulatory compliance.\n\nSubscribe for more conversations with global leaders shaping the future of enterprise AI, governance, and responsible innovation. [...] \n## Transcript\nyou think about um the speed to which uh a gap c",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Truist advances AI to create more meaningful client interactions - Sep 9, 2026",
+          "url": "https://media.truist.com/2026-09-09-Truist-advances-AI-to-create-more-meaningful-client-interactions",
+          "domain": "media.truist.com",
+          "snippet": "AI Call Summaries handle the note-taking so care center teammates can focus on clients, resolving needs faster and delivering more personalized service.\n\nCHARLOTTE, N.C., Sept. 9, 2026 /PRNewswire/ -- Truist Financial Corp. (NYSE: TFC) today announced the full deployment of AI Call Summaries across its care centers, using generative AI to automatically convert client conversations into concise, structured summaries within seconds. [...] As one of Truist's earliest enterprise-scale generative AI applications approved for broad use, the capability reflects",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Truist appoints 3 executives to banking leadership roles | TFC Stock News",
+          "url": "https://www.stocktitan.net/news/TFC/truist-announces-leadership-8hg9e61dmu8e.html",
+          "domain": "stocktitan.net",
+          "snippet": "# Truist announces leadership appointments\n## Rhea-AI Summary\nTruist Financial (NYSE: TFC) announced executive appointments across consumer banking, small business banking and companywide strategy, alongside a leadership departure. [...] \n### Stock reaction\nAI-generated analysis. How Rhea-AI works. Not financial advice.\n\nExecutive appointments enhance Truist's leadership as the company sharpens its strategic priorities and invests for its next phase of growth\n\nTFC) today announced executive leadership appointments to complement the bank's existing team a",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Truist advances AI to create more meaningful client interactions - Sep 9, 2026",
+          "url": "https://ir.truist.com/2026-09-09-Truist-advances-AI-to-create-more-meaningful-client-interactions",
+          "domain": "ir.truist.com",
+          "snippet": "# Newsroom\nAI Call Summaries handle the note-taking so care center teammates can focus on clients, resolving needs faster and delivering more personalized service.\n\nCHARLOTTE, N.C., Sept. 9, 2026 /PRNewswire/ -- Truist Financial Corp. (NYSE: TFC) today announced the full deployment of AI Call Summaries across its care centers, using generative AI to automatically convert client conversations into concise, structured summaries within seconds. [...] Across Truist Care Centers, AI Call Summaries help teammates access key information from prior interactions ",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "The Truist CIO is #34 on The Most Innovative People in Finance ranking | American Banker",
+          "url": "https://www.americanbanker.com/news/the-truist-cio-is-34-on-the-most-innovative-people-in-finance-ranking",
+          "domain": "americanbanker.com",
+          "snippet": "# Truist will shed another lending unit as makeover continues\n## More From American Banker\n\nAFCO, an insurance premium finance business, is the latest noncore lending segment that will get axed as part of a bankwide review being led by new CEO Mike Lyons.\n\nAllissa Kline \n\n## The quantum sell-off misses the real threat to crypto\n\nAs crypto firms increasingly deploy autonomous AI agents across their networks, the industry faces a rapidly compounding security challenge.\n\nMegan Ryan [...] \n\n## Can AI predict the future? Maybe\n\nThe ability of an AI to predict",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Why Truist Ventures Invested in Rogo: Responsible AI for Investment Banking | Truist Bank",
+          "url": "https://www.truist.com/who-we-are/truist-ventures/insights/why-we-invested-in-rogo",
+          "domain": "truist.com",
+          "snippet": "# Why We Invested in Rogo\nThe team leveraged firsthand workflow expertise\u2014from junior analysts to senior bankers\u2014to design a generative AI platform, purpose built for financial services. At the core of Rogo\u2019s technology is a proprietary retrieval augmented generation (RAG) approach that synthesizes and factchecks data, reduces hallucinations, and delivers reliable outputs across multiple foundational large language models.",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Truist Financial AI Adoption Tracker | Larridin | AI Initiative Tracker",
+          "url": "https://data.larridin.com/data/ai-tracker/company/truist-financial",
+          "domain": "data.larridin.com",
+          "snippet": "# Truist Financial AI Adoption Tracker\n## Overview\nThe appointment signals Truist's commitment to responsibly harnessing AI power to transform client and teammate experiences\\. The bank has developed comprehensive AI capabilities including Truist Assist, an AI-enhanced digital assistant handling 500,000 monthly conversations, and Truist Insights platform delivering over 550 million personalized financial insights annually\\. [...] \n## AI Initiatives\n### Chandra Kapireddy as Head of Generative AI\nJuly 2025\n\nSenior leadership hire from JPMorgan Chase to lea",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "f6d4be79-6e57-45bf-a177-e6802aaffff9",
+      "created_at": "2026-12-09T16:00:06Z",
+      "source_mode": "target_account",
+      "trigger_source": "batch_reprocess",
+      "company_name": "Kohl's",
+      "domain": "kohls.com",
+      "contact_name": null,
+      "contact_email": null,
+      "contact_title": null,
+      "is_disqualified": false,
+      "disqualification_reason": null,
+      "sec_data": {
+        "matched": true,
+        "cik": "0000885639",
+        "official_name": "KOHLS Corp",
+        "ticker": "KSS",
+        "sic_description": "Retail-Department Stores",
+        "revenue_usd_billions": 15.53,
+        "revenue_usd_exact": 15527000000,
+        "revenue_period_end": "2026-01-31",
+        "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_10k_url": "https://www.sec.gov/Archives/edgar/data/885639/000119312526115982/kss-20260131.htm",
+        "latest_10k_date": "2026-03-19",
+        "recent_filings": [
+          {
+            "form": "8-K",
+            "filing_date": "2026-11-24",
+            "url": "https://www.sec.gov/Archives/edgar/data/885639/000119312526473133/d168523d8k.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-11-18",
+            "url": "https://www.sec.gov/Archives/edgar/data/885639/000119312526467271/kss-20261118.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "10-K",
+            "filing_date": "2026-03-19",
+            "url": "https://www.sec.gov/Archives/edgar/data/885639/000119312526115982/kss-20260131.htm",
+            "description": "10-K"
+          }
+        ],
+        "note": null
+      },
+      "estimated_revenue_usd_billions": 15.53,
+      "signals": [
+        {
+          "category": "financial_scale",
+          "title": "Kohl's Annual Revenue",
+          "evidence_snippet": "Kohl's reported revenue of 15.53 billion for the period ending 2026-01-31.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/885639/000119312526115982/kss-20260131.htm",
+          "source_domain": "sec.gov",
+          "date": "2026-03-19",
+          "confidence": "high"
+        },
+        {
+          "category": "gcp_cloud",
+          "title": "Kohl's Enterprise Data Platform and Analytics on Google Cloud",
+          "evidence_snippet": "Kyle Luchinski, director of enterprise data platform, analytics, and AI enablement at Kohl's, discusses the company's use of Google Cloud to reduce the cost of curiosity and provide trusted insights.",
+          "source_url": "https://cloud.google.com/customers/kohls",
+          "source_domain": "cloud.google.com",
+          "date": null,
+          "confidence": "high"
+        },
+        {
+          "category": "ai_initiative",
+          "title": "Kohl's Launches Gemini-Powered AI Shopping Assistant",
+          "evidence_snippet": "Kohl's launched a Gift Finder and a back-to-school AI assistant built using Google Cloud's Gemini Enterprise for Customer Experience.",
+          "source_url": "https://www.retaildive.com/news/kohls-ai-gift-finding-google-cloud/818590",
+          "source_domain": "retaildive.com",
+          "date": null,
+          "confidence": "high"
+        },
+        {
+          "category": "ai_initiative",
+          "title": "Kohl's Expands Gemini AI Assistant Usage",
+          "evidence_snippet": "Kohl's unveiled its latest artificial intelligence tool, built using Google Cloud's Gemini Enterprise for Customer Experience, for back-to-school shopping recommendations.",
+          "source_url": "https://www.digitalcommerce360.com/2026/08/05/kohls-google-gemini-ai-assistant-back-to-school-shopping",
+          "source_domain": "digitalcommerce360.com",
+          "date": "2026-08-05",
+          "confidence": "high"
+        },
+        {
+          "category": "exec_trigger",
+          "title": "Arianne Parisi Named Chief Customer Officer",
+          "evidence_snippet": "Kohl's announced that Arianne Parisi has been named Chief Customer Officer, reporting to CEO Michael J. Bender, in a newly created role focused on omnichannel customer experience.",
+          "source_url": "https://investors.kohls.com/news/news-details/2026/Kohls-Names-Arianne-Parisi-Chief-Customer-Officer/default.aspx",
+          "source_domain": "investors.kohls.com",
+          "date": null,
+          "confidence": "high"
+        }
+      ],
+      "executive_brief": {
+        "so_what": "Kohl's generates 15.53 billion in annual revenue and is scaling its enterprise data platform on Google Cloud. The company is actively deploying Gemini Enterprise for Customer Experience to power its shopping assistants. Techolution provides the specialized delivery expertise to accelerate these Gemini-powered omnichannel initiatives.",
+        "why_now": "The appointment of Arianne Parisi as Chief Customer Officer signals a strategic shift toward unified omnichannel experiences. This leadership change creates an immediate need to scale existing Gemini Enterprise tools across the customer journey.",
+        "buying_committee_roles": [
+          "Chief Customer Officer",
+          "Director of Enterprise Data Platform and Analytics",
+          "Chief Technology Officer",
+          "VP of Digital Commerce"
+        ],
+        "tailored_opener": "I am following your work with Gemini Enterprise to power the Kohl's shopping assistants. I would like to discuss how Techolution can help scale these Google Cloud initiatives under Arianne Parisi's new customer experience mandate."
+      },
+      "score_breakdown": {
+        "total_score": 81,
+        "tier": "Tier 2 (Warm)",
+        "routing_queue": "SDR Outbound Sequence",
+        "recommended_play": "Google Cloud / Gemini Enterprise FSR Co-Sell",
+        "components": [
+          {
+            "key": "revenue_icp",
+            "label": "Revenue ICP Fit",
+            "points": 23,
+            "max_points": 25,
+            "rationale": "Verified $15.53B revenue ($10B-$49.9B Fortune 500 enterprise scale)."
+          },
+          {
+            "key": "legacy_debt",
+            "label": "Legacy Debt / AppMod.AI",
+            "points": 8,
+            "max_points": 25,
+            "rationale": "$16B traditional enterprise brownfield baseline (no direct COBOL/mainframe citation)."
+          },
+          {
+            "key": "gcp_ai",
+            "label": "GCP Cloud & AI",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Multi-signal Google Cloud + AI momentum (3 GCP, 2 AI verified)."
+          },
+          {
+            "key": "buying_trigger",
+            "label": "Buying Window / Exec",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Active CTO/CIO/AI leadership mandate + 2025/2026 transformation catalyst (1 leadership citations)."
+          }
+        ]
+      },
+      "hubspot_sync": {
+        "mode": "dry_run",
+        "company_action": "dry_run_upsert",
+        "hubspot_company_id": null,
+        "hubspot_company_url": null,
+        "contact_action": null,
+        "hubspot_contact_id": null,
+        "hubspot_contact_url": null,
+        "associated": false,
+        "properties_written": {
+          "name": "KOHLS Corp",
+          "domain": "kohls.com",
+          "revops_icp_score": 81,
+          "revops_tier": "Tier 2 (Warm)",
+          "revops_recommended_play": "Google Cloud / Gemini Enterprise FSR Co-Sell",
+          "revops_signal_summary": "Kohl's generates 15.53 billion in annual revenue and is scaling its enterprise data platform on Google Cloud. The company is actively deploying Gemini Enterprise for Customer Experience to power its shopping assistants. Techolution provides the specialized delivery expertise to accelerate these Gemini-powered omnichannel initiatives.",
+          "revops_buying_hook": "I am following your work with Gemini Enterprise to power the Kohl's shopping assistants. I would like to discuss how Techolution can help scale these Google Cloud initiatives under Arianne Parisi's new customer experience mandate.",
+          "revops_last_enriched_at": "2026-12-09T16:00:14Z",
+          "annualrevenue": "15527000000",
+          "industry": "RETAIL"
+        },
+        "contact_properties_written": {},
+        "synced_at": "2026-12-09T16:00:14Z",
+        "error": null
+      },
+      "slack_alert": {
+        "mode": "dry_run",
+        "sent": false,
+        "reason": "Score 81/100 below active Tier-1 threshold (>= 82).",
+        "http_status": null,
+        "payload": null,
+        "sent_at": null
+      },
+      "telemetry": {
+        "latency_ms": 8714,
+        "collector_latency_ms": 2607,
+        "llm_latency_ms": 4805,
+        "verified_citations_count": 5,
+        "dropped_unverified_count": 0,
+        "dropped_stale_count": 0,
+        "collected_urls_count": 8,
+        "prompt_tokens": 3299,
+        "output_tokens": 985,
+        "total_tokens": 4284,
+        "gemini_cost_usd": 0.000724,
+        "tavily_cost_usd": 0.02,
+        "estimated_cost_usd": 0.020724,
+        "model_used": "gemini-3.1-flash-lite",
+        "fast_gated": false,
+        "cached": false
+      },
+      "collected_sources": [
+        {
+          "bucket": "exec_trigger",
+          "title": "Ratnakar Lavu Joins Elevance Health as CDIO | Fortune posted on the topic | LinkedIn",
+          "url": "https://www.linkedin.com/posts/fortune_after-nike-and-kohls-elevance-healths-activity-7432837121834602499-3u3q",
+          "domain": "linkedin.com",
+          "snippet": "# Ratnakar Lavu Joins Elevance Health as CDIO\nFor more than two decades, Ratnakar Lavu\u2019s career in technology focused on retailers including Macy\u2019s and Bloomingdale\u2019s. As his career matured, he moved into the C-suite to serve as chief technology officer at department store Kohl\u2019s and global chief digital information office at sportswear giant Nike. But in early 2024, Lavu took a big leap into an entirely new industry. He became CDIO at health benefits provider Elevance Health, which ranks No. [...] \u201cAt Elevance Health, I\u2019m trying to do the same thing.\u201d L",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "Kohl's case study | Google Cloud",
+          "url": "https://cloud.google.com/customers/kohls",
+          "domain": "cloud.google.com",
+          "snippet": "\u201cStandard reporting often gives you better questions, but you have to go somewhere else to get the answers,\u201d says Kyle Luchinski, director of enterprise data platform, analytics, and AI enablement at Kohl\u2019s. \u201cOur goal is to dramatically reduce the cost of curiosity. We want associates to be able to get trusted insights faster, ask better questions, and make more informed decisions across the business.\u201d [...] Rather than sifting through raw data, the conversational agent automatically surfaces the right information every time. Using Looker\u2019s trusted seman",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Kohl\u2019s delves into AI for gift finding, aiding associates | Retail Dive",
+          "url": "https://www.retaildive.com/news/kohls-ai-gift-finding-google-cloud/818590",
+          "domain": "retaildive.com",
+          "snippet": "# Dive Brief:\n- Kohl\u2019s has launched a Gift Finder for Mother\u2019s Day, a conversational AI shopping agent created with Google Cloud\u2019s Gemini Enterprise for Customer Experience, the retailer said in a press release last week.\n- The shopping agent provides personalized gift ideas based on the recipient\u2019s hobbies, interests and style. Shoppers can upload images to find similar products, receive recommendations, review product information and add items to their cart without leaving the chat. [...] \n- Kohl\u2019s has also built an AI analytics tool for employees powe",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Kohl\u2019s, Inc. - Kohl's Names Arianne Parisi Chief Customer Officer",
+          "url": "https://investors.kohls.com/news/news-details/2026/Kohls-Names-Arianne-Parisi-Chief-Customer-Officer/default.aspx",
+          "domain": "investors.kohls.com",
+          "snippet": "Loading ...\n\nLoading ...\n\nMENOMONEE FALLS, Wis.--(BUSINESS WIRE)-- Kohl's (NYSE: KSS) today announced that Arianne Parisi has been named Kohl's Chief Customer Officer, reporting to CEO Michael J. Bender. In this newly created role, Parisi will be responsible for enhancing the omnichannel customer experience across marketing, brand and creative, loyalty, personalization, media, and digital commerce, including Kohls.com and the Kohl's App. [...] She will focus on strengthening the full customer lifecycle, modernizing the omnichannel experience, and connect",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Kohl's debuts Gemini-powered AI assistant in time for back-to-school shopping",
+          "url": "https://www.digitalcommerce360.com/2026/08/05/kohls-google-gemini-ai-assistant-back-to-school-shopping",
+          "domain": "digitalcommerce360.com",
+          "snippet": "Kohl\u2019s unveiled its latest artificial intelligence (AI) tool, urging back-to-school shoppers to give the technology a try for school supplies recommendations and other use cases.\n\nThe Kohl\u2019s AI assistant, which was built using Google Cloud\u2019s Gemini Enterprise for Customer Experience, according to the retailer, follows the retailer\u2019s Mother\u2019s Day Gift Finder as the company looks for new ways to integrate AI into its customer experience. [...] Kohl\u2019s Corp. is No. 25 in the Top 1000 Database. The market research tool tracks North America\u2019s largest online re",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "3f8d0a00-d55a-4cac-8fd4-3dfa90126a06",
+      "created_at": "2026-12-09T15:59:54Z",
+      "source_mode": "target_account",
+      "trigger_source": "batch_reprocess",
+      "company_name": "Macy's",
+      "domain": "macys.com",
+      "contact_name": null,
+      "contact_email": null,
+      "contact_title": null,
+      "is_disqualified": false,
+      "disqualification_reason": null,
+      "sec_data": {
+        "matched": true,
+        "cik": "0000794367",
+        "official_name": "Macy's, Inc.",
+        "ticker": "M",
+        "sic_description": "Retail-Department Stores",
+        "revenue_usd_billions": 22.62,
+        "revenue_usd_exact": 22621000000,
+        "revenue_period_end": "2026-01-31",
+        "revenue_tag": "Revenues",
+        "latest_10k_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026021721/m-20260131.htm",
+        "latest_10k_date": "2026-03-27",
+        "recent_filings": [
+          {
+            "form": "8-K",
+            "filing_date": "2026-12-02",
+            "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/n-20261202.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-10-23",
+            "url": "https://www.sec.gov/Archives/edgar/data/794367/000079436726000049/n-20261023.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "10-K",
+            "filing_date": "2026-03-27",
+            "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026021721/m-20260131.htm",
+            "description": "10-K"
+          }
+        ],
+        "note": null
+      },
+      "estimated_revenue_usd_billions": 22.62,
+      "signals": [
+        {
+          "category": "financial_scale",
+          "title": "Macy's, Inc. Annual Revenue",
+          "evidence_snippet": "Macy's, Inc. reported revenue of 22.62 billion for the period ending 2026-01-31.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026021721/m-20260131.htm",
+          "source_domain": "sec.gov",
+          "date": "2026-03-27",
+          "confidence": "high"
+        },
+        {
+          "category": "ai_initiative",
+          "title": "Launch of Ask Macy's AI Shopping Assistant",
+          "evidence_snippet": "On March 23, 2026, Macy's officially launched Ask Macy's, a conversational AI shopping assistant built on Google's Gemini agentic AI platform.",
+          "source_url": "https://happycapyguide.com/blog/macys-ask-macys-ai-shopping-assistant-google-gemini-475-percent-spending-2026",
+          "source_domain": "happycapyguide.com",
+          "date": "2026-03-23",
+          "confidence": "high"
+        },
+        {
+          "category": "gcp_cloud",
+          "title": "Macy's partnership with Google Cloud for AI development",
+          "evidence_snippet": "Macy's built its Gemini AI shopping assistant in four weeks with a partner (Google Cloud).",
+          "source_url": "https://case-studies.ai/case-studies/customer-engagement/CE-140-conversational-shopping-assistant-macys",
+          "source_domain": "case-studies.ai",
+          "date": null,
+          "confidence": "high"
+        }
+      ],
+      "executive_brief": {
+        "so_what": "Macy's generated 22.62 billion in annual revenue and successfully deployed the Ask Macy's shopping assistant using Google Gemini. Techolution provides the specialized engineering capacity to scale these Gemini Enterprise agentic workflows across your broader retail operations. We deliver production-grade Google Cloud and Vertex AI implementations to expand your existing AI footprint.",
+        "why_now": "Following the successful four-week launch of your Gemini-based shopping assistant, 2027 planning requires scaling these agentic capabilities to maintain your competitive retail position.",
+        "buying_committee_roles": [
+          "Chief Technology Officer",
+          "Chief Digital Officer",
+          "VP of E-commerce",
+          "Head of AI and Data Science"
+        ],
+        "tailored_opener": "I saw your team built the Ask Macy's assistant on Gemini in just four weeks. I would like to discuss how Techolution can help scale your Google Cloud and Vertex AI initiatives to support your 2027 retail objectives."
+      },
+      "score_breakdown": {
+        "total_score": 72,
+        "tier": "Tier 2 (Warm)",
+        "routing_queue": "SDR Outbound Sequence",
+        "recommended_play": "Google Cloud / Gemini Enterprise FSR Co-Sell",
+        "components": [
+          {
+            "key": "revenue_icp",
+            "label": "Revenue ICP Fit",
+            "points": 23,
+            "max_points": 25,
+            "rationale": "Verified $22.62B revenue ($10B-$49.9B Fortune 500 enterprise scale)."
+          },
+          {
+            "key": "legacy_debt",
+            "label": "Legacy Debt / AppMod.AI",
+            "points": 8,
+            "max_points": 25,
+            "rationale": "$23B traditional enterprise brownfield baseline (no direct COBOL/mainframe citation)."
+          },
+          {
+            "key": "gcp_ai",
+            "label": "GCP Cloud & AI",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Multi-signal Google Cloud + AI momentum (1 GCP, 2 AI verified)."
+          },
+          {
+            "key": "buying_trigger",
+            "label": "Buying Window / Exec",
+            "points": 16,
+            "max_points": 25,
+            "rationale": "Active 2025/2026 enterprise partnership & rollout buying window (2 verified catalysts)."
+          }
+        ]
+      },
+      "hubspot_sync": {
+        "mode": "dry_run",
+        "company_action": "dry_run_upsert",
+        "hubspot_company_id": null,
+        "hubspot_company_url": null,
+        "contact_action": null,
+        "hubspot_contact_id": null,
+        "hubspot_contact_url": null,
+        "associated": false,
+        "properties_written": {
+          "name": "Macy's, Inc.",
+          "domain": "macys.com",
+          "revops_icp_score": 72,
+          "revops_tier": "Tier 2 (Warm)",
+          "revops_recommended_play": "Google Cloud / Gemini Enterprise FSR Co-Sell",
+          "revops_signal_summary": "Macy's generated 22.62 billion in annual revenue and successfully deployed the Ask Macy's shopping assistant using Google Gemini. Techolution provides the specialized engineering capacity to scale these Gemini Enterprise agentic workflows across your broader retail operations. We deliver production-grade Google Cloud and Vertex AI implementations to expand your existing AI footprint.",
+          "revops_buying_hook": "I saw your team built the Ask Macy's assistant on Gemini in just four weeks. I would like to discuss how Techolution can help scale your Google Cloud and Vertex AI initiatives to support your 2027 retail objectives.",
+          "revops_last_enriched_at": "2026-12-09T16:00:02Z",
+          "annualrevenue": "22621000000",
+          "industry": "RETAIL"
+        },
+        "contact_properties_written": {},
+        "synced_at": "2026-12-09T16:00:02Z",
+        "error": null
+      },
+      "slack_alert": {
+        "mode": "dry_run",
+        "sent": false,
+        "reason": "Score 72/100 below active Tier-1 threshold (>= 82).",
+        "http_status": null,
+        "payload": null,
+        "sent_at": null
+      },
+      "telemetry": {
+        "latency_ms": 8862,
+        "collector_latency_ms": 3702,
+        "llm_latency_ms": 3849,
+        "verified_citations_count": 3,
+        "dropped_unverified_count": 0,
+        "dropped_stale_count": 1,
+        "collected_urls_count": 16,
+        "prompt_tokens": 4810,
+        "output_tokens": 895,
+        "total_tokens": 5705,
+        "gemini_cost_usd": 0.000839,
+        "tavily_cost_usd": 0.02,
+        "estimated_cost_usd": 0.020839,
+        "model_used": "gemini-3.1-flash-lite",
+        "fast_gated": false,
+        "cached": false
+      },
+      "collected_sources": [
+        {
+          "bucket": "exec_trigger",
+          "title": "Macy\u2019s NPS continues to climb following store revamps",
+          "url": "https://www.customerexperiencedive.com/news/macys-nps-continues-climb-following-store-revamps/830095",
+          "domain": "customerexperiencedive.com",
+          "snippet": "# Macy\u2019s NPS continues to climb following store revamps\n## Dive Insight:\nExperience initiatives weren\u2019t limited to brick and mortar. Bloomingdale's launched an AI-powered shopping assistant to assist with product discovery during the quarter, according to Spring. Macy\u2019s introduced a shopping assistant in the spring, and it is now being expanded to associates to help them deliver better customer service. [...] One area of focus is back-end operations, where Macy\u2019s Inc. is using AI to ensure it has the right products in the right place to ensure in-stocks,",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Macy's built its Gemini AI shopping assistant in four weeks",
+          "url": "https://case-studies.ai/case-studies/customer-engagement/CE-140-conversational-shopping-assistant-macys",
+          "domain": "case-studies.ai",
+          "snippet": "# Macy's built its Gemini AI shopping assistant in four weeks\n### Macy's, Inc.United StatesGeneral merchandiseScaled since Mar 2026Who built it Built with a partner (Google Cloud)Human oversight Assists peopleUse case Conversational assistantScale thousands of shoppers each dayScenario Conversational shopping assistantBusiness function Sales and marketingOrganization Enterprise, 10,000 to 99,999 employeesAI types Generative AI, Agentic AI, Conversational AI, Machine learning, Computer visionUsers thousands of shoppers each day\n\nWho built it [...] Built w",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Keith Credendino, Chief Information Officer at Macy\u2019s",
+          "url": "https://www.youtube.com/watch?v=GYyh5CQpmBc",
+          "domain": "youtube.com",
+          "snippet": "# Keith Credendino, Chief Information Officer at Macy\u2019s\n## Transcript\nAnd on November 20th, we'll have Charles Watson, CEO of Small Sliders. So, I hope that many of you will be able to make it for those those events. But now, it is my great pleasure to introduce our speaker today, Keith Credendino. Keith is the Chief Information Officer of Macy's Incorporated, overseeing technology for customer experiences, infrastructure, and operations. He leads Macy's modernization through data-driven personalization, warehouse automation, and labor optimization. [...",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Macy's 'Ask Macy's' AI Chatbot Boosts Spending 475% \u2014 Powered by Google Gemini | Happycapy Guide",
+          "url": "https://happycapyguide.com/blog/macys-ask-macys-ai-shopping-assistant-google-gemini-475-percent-spending-2026",
+          "domain": "happycapyguide.com",
+          "snippet": "# Macy's \"Ask Macy's\" AI Chatbot Drives 475% Spending Increase \u2014 Powered by Google Gemini\nOn March 23, 2026, Macy's officially launched \"Ask Macy's,\" a conversational AI shopping assistant built on Google's Gemini agentic AI platform. The result: customers who engage with the bot spend nearly five times more per visit than those who don't.\n\nThat's not a soft metric \u2014 that's the clearest ROI signal the retail AI industry has produced to date. [...] \n## How Macy's Built It\nThe underlying infrastructure is Google's Gemini agentic AI platform \u2014 the same tech",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Keith Credendino - EVP, Chief Information and Technology Officer at Macy'sProfile & Network | Bizkonnect",
+          "url": "https://www.bizkonnect.ai/executives/credendino",
+          "domain": "bizkonnect.ai",
+          "snippet": "BizKonnect\n\nHomeCompaniesSolutionsGet Free SampleLogin\n\nHome \u203a Executives \u203a Keith Credendino\n\nKeith CredendinoKC\n\n# Keith Credendino\n\nChief Information and Technology Officer (CIO / CTO) at Macy's, Inc.\n\nMacy's\u2022Atlanta Metropolitan Area, United States\n\nView LinkedIn Profile\n\nStart Free Trial\n\nExperience29+ Years\n\nLevelCXO [...] \n\n## Executive Overview\n\nTechnology executive and MBA professional with proven leadership and management skills and deep digital, data, guest experience, commercial, product, and technology expertise. Strong record of success deli",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "AutoZone, Home Depot, Macy\u2019s, Ulta enter Google Agentic AI partnerships | Chain Store Age",
+          "url": "https://chainstoreage.com/autozone-home-depot-macys-ulta-enter-google-agentic-ai-partnerships",
+          "domain": "chainstoreage.com",
+          "snippet": "Advertisement - article continues below Advertisement The Ask Macy's agentic chatbot. Macy\u2019sMacy\u2019s Inc. officially launched a shopping chatbot known as \u201cAsk Macy\u2019s,\u201d based on Google Gemini, in March 2026 following a December 2025 pilot. However, the retailer officially introduced the solution at Google Next 2026.\\[READ MORE: Macy\u2019s unveils Google Gemini-based AI shopping assistant]Ask Macy\u2019s is designed for shoppers to converse and interact with as they would with a human retail associate. [...] It can also recommend related items that go well with what ",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Macy\u2019s to appoint Naveen Krishna as Chief Technology Officer",
+          "url": "https://fashionunited.com/executive/report/macy-s-to-appoint-naveen-krishna-as-chief-technology-officer/2018061421749",
+          "domain": "fashionunited.com",
+          "snippet": "# Macy\u2019s to appoint Naveen Krishna as Chief Technology Officer\nMacy's, Inc. has announced that Naveen Krishna will be appointed Chief Technology Officer, effective June 16, 2018. The company said, reporting to Hal Lawton, President of Macy's, and based in John's Creek, GA, Krishna will be responsible for driving the technology strategy and direction for Macy's, Inc., including all store, ecommerce and internal-facing technologies. [...] \"I'm thrilled to have Naveen Krishna join the Macy's team as we enhance our focus on technology,\" said Lawton in a stat",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Macy's Rolls Out Google Gemini-Powered AI Shopping Assistant, Users Spend Nearly 5x More | Agentic Commerce Daily",
+          "url": "https://agenticcommercedaily.com/macys-google-gemini-shopping-assistant",
+          "domain": "agenticcommercedaily.com",
+          "snippet": "# Macy's Rolls Out Google Gemini-Powered AI Shopping Assistant, Users Spend Nearly 5x More\n## Key Takeaways\n1. Macy\u2019s launches Google Gemini-based conversational AI assistant \u201cAsk Macy\u2019s\u201d across all digital channels\n2. During testing, AI users spent approximately 4.75x more than non-users, proving concrete ROI\n3. Gap, Wayfair, and Walmart accelerate Gemini adoption as agentic commerce goes mainstream [...] \n\n## Macy\u2019s Officially Launches Conversational AI Shopping Assistant\n\\\nMacy's unveils Google Gemini-based AI shopping assistant  \n\\\nMacy's Inc. is joi",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "US retailer Macy\u2019s appoints Keith Credendino as Chief Information Officer as Laura Miller enters retirement \u2014 Retail Technology Innovation Hub",
+          "url": "https://retailtechinnovationhub.com/home/2024/7/10/us-retailer-macys-appoint-keith-credendino-as-chief-information-officer-as-laura-miller-enters-retirement",
+          "domain": "retailtechinnovationhub.com",
+          "snippet": "Macy\u2019s reports that Keith Credendino has been named Chief Information Officer, effective 4th August.\n\nCredendino who is currently Senior Vice President of Technology Product Development, Customer Experience, will succeed Laura Miller as CIO and join the company\u2019s Corporate Strategy Group, reporting to Adrian V. Mitchell, Chief Operating Officer and Chief Financial Officer. [...] \u201cAs our new CIO, Keith will continue to simplify and modernise our technology stack as part of our company\u2019s growth strategy, A Bold New Chapter.\u201d\n\n\u201cThere is still much work to b",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Macy's Rolls Out Google Gemini-Powered AI Shopping Assistant, Users Spend Nearly 5x More | Stellagent",
+          "url": "https://stellagent.ai/insights/macys-google-gemini-shopping-assistant",
+          "domain": "stellagent.ai",
+          "snippet": "# Macy's Rolls Out Google Gemini-Powered AI Shopping Assistant, Users Spend Nearly 5x More\n## Key Takeaways\n1. Macy's launches Google Gemini-based conversational AI assistant \"Ask Macy's\" across all digital channels\n2. During testing, AI users spent approximately 4.75x more than non-users, proving concrete ROI\n3. Gap, Wayfair, and Walmart accelerate Gemini adoption as agentic commerce goes mainstream [...] \n## Background and Industry Trends\nMacy's AI assistant deployment comes amid a broader \"agentic commerce\" wave sweeping the retail industry. At the Ja",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Macy\u2019s, Inc. Announces Changes to Its Senior Leadership Team",
+          "url": "https://www.businesswire.com/news/home/20210301005993/en/Macy\u2019s-Inc.-Announces-Changes-to-Its-Senior-Leadership-Team",
+          "domain": "businesswire.com",
+          "snippet": "# Macy\u2019s, Inc. Announces Changes to Its Senior Leadership Team\n- Laura Miller has been appointed chief information officer, effective March 15, 2021. In this role, Miller will report directly to Gennette and will be responsible for the company\u2019s information technology platforms and teams. Most recently, she served as chief information officer of InterContinental Hotel Group (IHG). Miller succeeds chief technology officer Naveen Krishna, who is leaving the company.",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Google helps develop 'Ask Macy's' AI agent",
+          "url": "https://www.digitalcommerce360.com/2026/04/23/google-helps-develop-ask-macys-ai-agent/amp",
+          "domain": "digitalcommerce360.com",
+          "snippet": "Google and Macy\u2019s have developed an artificial intelligence (AI) agent called \u201cAsk Macy\u2019s.\u201d\n\nUsing Google\u2019s Gemini Enterprise for Customer Experience offering, the department store operator has launched a beta version of its chat interface, Macy\u2019s AI. [...] \n# How long did it take to build the Ask Macy\u2019s AI tool?\nMacy\u2019s had worked for about six months on its own proprietary AI agent for its website, according to the announcement. The retailer then learned about Google\u2019s Gemini Enterprise for Customer Experience, which was not available at the start of Ma",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Macy\u2019s promotes Yasir Anwar as Chief Technology Officer",
+          "url": "https://fashionunited.com/executive/management/macy-s-promotes-yasir-anwar-as-chief-technology-officer/2017060416076",
+          "domain": "fashionunited.com",
+          "snippet": "# Macy\u2019s promotes Yasir Anwar as Chief Technology Officer\n\"Bringing the Macy's technology teams together under Yasir's leadership will result in faster time to market and decision making through a streamlined IT organization that will create nimble platforms for continuous business transformation. Mike's focus on product and customer experience will ensure that our best customer continues to be able to shop the way she lives both on-line and in-store,\" said President and Chief Executive Officer Jeff Gennette in a media release. [...] \n\n## Macy\u2019s strength",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "cc2a78dc-862f-41ec-bf00-8bc9fc55dca6",
+      "created_at": "2026-12-09T15:59:43Z",
+      "source_mode": "target_account",
+      "trigger_source": "batch_reprocess",
+      "company_name": "Albertsons",
+      "domain": "albertsons.com",
+      "contact_name": null,
+      "contact_email": null,
+      "contact_title": null,
+      "is_disqualified": false,
+      "disqualification_reason": null,
+      "sec_data": {
+        "matched": true,
+        "cik": "0001646972",
+        "official_name": "Albertsons Companies, Inc.",
+        "ticker": "ACI",
+        "sic_description": "Retail-Grocery Stores",
+        "revenue_usd_billions": 83.17,
+        "revenue_usd_exact": 83172500000,
+        "revenue_period_end": "2026-02-28",
+        "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_10k_url": "https://www.sec.gov/Archives/edgar/data/1646972/000164697226000032/aci-20260228.htm",
+        "latest_10k_date": "2026-04-27",
+        "recent_filings": [
+          {
+            "form": "8-K",
+            "filing_date": "2026-11-18",
+            "url": "https://www.sec.gov/Archives/edgar/data/1646972/000164697226000073/aci-20261118.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-11-10",
+            "url": "https://www.sec.gov/Archives/edgar/data/1646972/000164697226000069/aci-20261110.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "10-K",
+            "filing_date": "2026-04-27",
+            "url": "https://www.sec.gov/Archives/edgar/data/1646972/000164697226000032/aci-20260228.htm",
+            "description": "10-K"
+          }
+        ],
+        "note": null
+      },
+      "estimated_revenue_usd_billions": 83.17,
+      "signals": [
+        {
+          "category": "financial_scale",
+          "title": "Annual Revenue Reporting",
+          "evidence_snippet": "Albertsons Companies, Inc. revenue of 83.17 billion for the period ending 2026-02-28.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1646972/000164697226000032/aci-20260228.htm",
+          "source_domain": "sec.gov",
+          "date": "2026-04-27",
+          "confidence": "high"
+        },
+        {
+          "category": "exec_trigger",
+          "title": "Appointment of Brian Rice to Board of Directors",
+          "evidence_snippet": "Albertsons announced the expansion of its board of directors with the appointment of Brian Rice, who has over 30 years of experience as a technology leader focused on digital innovation and artificial intelligence.",
+          "source_url": "https://www.grocerydive.com/news/albertsons-board-of-directors-AI-leadership-brian-rice-technology/813469",
+          "source_domain": "grocerydive.com",
+          "date": null,
+          "confidence": "high"
+        },
+        {
+          "category": "gcp_cloud",
+          "title": "Expansion of Strategic Partnership with Google Cloud",
+          "evidence_snippet": "Albertsons has expanded its strategic partnership with Google Cloud aiming to embed artificial intelligence into nearly every layer of its retail operations.",
+          "source_url": "https://internationalsupermarketnews.com/cy/albertsons-expands-ai-partnership-with-google-cloud-to-revolutionise-grocery-retail",
+          "source_domain": "internationalsupermarketnews.com",
+          "date": null,
+          "confidence": "high"
+        },
+        {
+          "category": "ai_initiative",
+          "title": "Deployment of Intelligent Quality Control Tool",
+          "evidence_snippet": "Albertsons Companies, Inc. on 13 May 2026 announced the deployment of a patent-pending Intelligent Quality Control tool that uses Google Cloud.",
+          "source_url": "https://business20channel.tv/albertsons-ai-supply-chain-2026-how-gemini-vision-reshapes-produce-quality-14-may-2026",
+          "source_domain": "business20channel.tv",
+          "date": "2026-05-14",
+          "confidence": "high"
+        },
+        {
+          "category": "legacy_debt",
+          "title": "Modernization and Migration of On-Premises Retail Systems",
+          "evidence_snippet": "Albertsons Companies drivers for modernization include limited store hardware capacities and the need to migrate on-premises retail systems to the cloud.",
+          "source_url": "https://www.slideshare.net/slideshow/albertsons-journey-modernize-and-migrate-onpremises-retail-systems-to-cloud/250393803",
+          "source_domain": "slideshare.net",
+          "date": null,
+          "confidence": "high"
+        }
+      ],
+      "executive_brief": {
+        "so_what": "Albertsons manages 83.17 billion in annual revenue while navigating significant constraints from legacy on-premises retail systems. We provide fixed-bid automated modernization to migrate these systems to the cloud. This approach directly supports your strategic goal of embedding artificial intelligence across retail operations.",
+        "why_now": "The recent appointment of Brian Rice to the board signals a mandate to accelerate digital innovation. Your ongoing migration of on-premises hardware to Google Cloud requires immediate modernization to support new AI tools.",
+        "buying_committee_roles": [
+          "Chief Information Officer",
+          "Chief Technology Officer",
+          "VP of Retail Technology",
+          "Head of Digital Transformation"
+        ],
+        "tailored_opener": "With your expansion of Google Cloud and the new focus on AI-driven retail, your legacy on-premises systems are a clear bottleneck. We offer fixed-bid automated modernization to accelerate your migration and support your new quality control tools."
+      },
+      "score_breakdown": {
+        "total_score": 100,
+        "tier": "Tier 1 (Priority)",
+        "routing_queue": "Enterprise AE + Presales Architect",
+        "recommended_play": "AppMod.AI \u2014 Fixed-Bid Legacy Modernization PoV",
+        "components": [
+          {
+            "key": "revenue_icp",
+            "label": "Revenue ICP Fit",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Verified $83.17B revenue ($50B+ Fortune 100 mega-enterprise scale)."
+          },
+          {
+            "key": "legacy_debt",
+            "label": "Legacy Debt / AppMod.AI",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Direct verified legacy modernization signal (1 cited) aligns with AppMod.AI."
+          },
+          {
+            "key": "gcp_ai",
+            "label": "GCP Cloud & AI",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Multi-signal Google Cloud + AI momentum (2 GCP, 3 AI verified)."
+          },
+          {
+            "key": "buying_trigger",
+            "label": "Buying Window / Exec",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Active CTO/CIO/AI leadership mandate + 2025/2026 transformation catalyst (1 leadership citations)."
+          }
+        ]
+      },
+      "hubspot_sync": {
+        "mode": "dry_run",
+        "company_action": "dry_run_upsert",
+        "hubspot_company_id": null,
+        "hubspot_company_url": null,
+        "contact_action": null,
+        "hubspot_contact_id": null,
+        "hubspot_contact_url": null,
+        "associated": false,
+        "properties_written": {
+          "name": "Albertsons Companies, Inc.",
+          "domain": "albertsons.com",
+          "revops_icp_score": 100,
+          "revops_tier": "Tier 1 (Priority)",
+          "revops_recommended_play": "AppMod.AI \u2014 Fixed-Bid Legacy Modernization PoV",
+          "revops_signal_summary": "Albertsons manages 83.17 billion in annual revenue while navigating significant constraints from legacy on-premises retail systems. We provide fixed-bid automated modernization to migrate these systems to the cloud. This approach directly supports your strategic goal of embedding artificial intelligence across retail operations.",
+          "revops_buying_hook": "With your expansion of Google Cloud and the new focus on AI-driven retail, your legacy on-premises systems are a clear bottleneck. We offer fixed-bid automated modernization to accelerate your migration and support your new quality control tools.",
+          "revops_last_enriched_at": "2026-12-09T15:59:49Z",
+          "annualrevenue": "83172500000",
+          "industry": "RETAIL"
+        },
+        "contact_properties_written": {},
+        "synced_at": "2026-12-09T15:59:49Z",
+        "error": null
+      },
+      "slack_alert": {
+        "mode": "dry_run",
+        "sent": false,
+        "reason": "Delivered to #revops-account-alerts.",
+        "http_status": null,
+        "payload": null,
+        "sent_at": "2026-12-09T15:59:51Z"
+      },
+      "telemetry": {
+        "latency_ms": 8430,
+        "collector_latency_ms": 2362,
+        "llm_latency_ms": 4446,
+        "verified_citations_count": 5,
+        "dropped_unverified_count": 0,
+        "dropped_stale_count": 0,
+        "collected_urls_count": 17,
+        "prompt_tokens": 4811,
+        "output_tokens": 1000,
+        "total_tokens": 5811,
+        "gemini_cost_usd": 0.000881,
+        "tavily_cost_usd": 0.02,
+        "estimated_cost_usd": 0.020881,
+        "model_used": "gemini-3.1-flash-lite",
+        "fast_gated": false,
+        "cached": false
+      },
+      "collected_sources": [
+        {
+          "bucket": "exec_trigger",
+          "title": "Albertsons brings AI expertise to board | Grocery Dive",
+          "url": "https://www.grocerydive.com/news/albertsons-board-of-directors-AI-leadership-brian-rice-technology/813469",
+          "domain": "grocerydive.com",
+          "snippet": "# Dive Brief:\n- Albertsons announced Friday the expansion of its board of directors with the appointment of Brian Rice, who has over 30 years of experience as a technology leader focused on digital innovation and artificial intelligence.\n- Rice currently serves as executive vice president and global chief information officer at McDonald\u2019s Corporation.\n- Making room on its board for Rice underscores Albertsons\u2019 commitment to scaling AI initiatives across its operations. [...] \n# Dive Insight:\nRice is also a liaison to McDonald\u2019s board of directors, tasked",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "Albertsons Expands AI Partnership with Google Cloud to Revolutionise Grocery Retail \u2013 ISN Magazine",
+          "url": "https://internationalsupermarketnews.com/cy/albertsons-expands-ai-partnership-with-google-cloud-to-revolutionise-grocery-retail",
+          "domain": "internationalsupermarketnews.com",
+          "snippet": "Albertsons has expanded its strategic partnership with Google Cloud aiming to embed artificial intelligence into nearly every layer of its retail operations from personalised shopping to supply chain forecasting and real-time inventory management The move signals a deeper commitment to using AI not just as a tool but as a foundation for future-proofing its business model in an increasingly data-driven grocery landscape [...] The upgraded collaboration will see Albertsons leveraging Google Cloud\u2019s Vertex AI platform to deliver ultra-personalised promotion",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "New Way Now: Albertsons Companies delivers fresh data insights for better products with Google AI",
+          "url": "https://www.youtube.com/watch?v=3lHJc1vYVZE",
+          "domain": "youtube.com",
+          "snippet": "# New Way Now: Albertsons Companies delivers fresh data insights for better products with Google AI\nThey added Gemini, Gemini Enterprise Agent Platform (formerly Vertex AI), and Vision AI and have so far built an AI-powered Quality Inspection Tool and a shopping AI assistant. Vision AI\u2019s use of advanced vision AI models lets Albertsons Companies  capture and analyze product images, then compare them against Albertsons Companies\u2019s established quality standards instantly. [...] Solution: Albertsons Companies added BigQuery to its cloud platform to unify da",
+          "published_date": null
+        },
+        {
+          "bucket": "legacy_debt",
+          "title": "Albertsons\u2019 Journey: Modernize and Migrate On-Premises Retail Systems to Cloud | PDF",
+          "url": "https://www.slideshare.net/slideshow/albertsons-journey-modernize-and-migrate-onpremises-retail-systems-to-cloud/250393803",
+          "domain": "slideshare.net",
+          "snippet": "on us by the global pandemic \u2022 Essential services - grocery \u2022 Meeting the increased demands \u2022 Hire more delivery staff \u2022 Pharmacy (6 million+ vaccinations) \u2022 Continued focus on customers, connection with the community  ALBERTSONS COMPANIES 5 Drivers for Modernization  ALBERTSONS COMPANIES 6 Drivers for Modernization \u2022 Limited store hardware capacities \u2022 Migrating and modernizing the legacy systems (Mainframe, stores systems,..) \u2022 Networking between cloud and existing legacy systems \u2022 [...] Integration with on-premises systems \u2022 On-premises Data Gravity \u2022",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Albertsons brings AI expertise to board",
+          "url": "https://finance.yahoo.com/news/albertsons-brings-ai-expertise-board-100000257.html",
+          "domain": "finance.yahoo.com",
+          "snippet": "# Albertsons brings AI expertise to board\n## Dive Brief:\n- Rice currently serves as executive vice president and global chief information officer at McDonald's Corporation.\n- Making room on its board for Rice underscores Albertsons' commitment to scaling AI initiatives across its operations. [...] \n## Dive Insight:\nRice is also a liaison to McDonald's board of directors, tasked with overseeing technology matters, the announcement noted.\n\n\"Brian is a proven technology and transformation leader who understands how to translate digital innovation into measu",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "Albertsons uses Google Cloud for new supply chain tool",
+          "url": "https://www.digitalcommerce360.com/2026/05/15/albertsons-google-cloud-supply-chain-tool",
+          "domain": "digitalcommerce360.com",
+          "snippet": "# Albertsons\u2019 other AI investments\nAlbertsons has worked with Google Cloud before on AI tools. In September 2025, the grocer debuted a conversational AI agent with Google Cloud\u2019s Vertex AI platform. The agent was implemented to drive personalization and streamline operations, Albertsons said at the time.",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Albertsons AI Supply Chain 2026: How Gemini Vision Reshapes Produce Quality - Business 2.0 News",
+          "url": "https://business20channel.tv/albertsons-ai-supply-chain-2026-how-gemini-vision-reshapes-produce-quality-14-may-2026",
+          "domain": "business20channel.tv",
+          "snippet": "# Albertsons AI Supply Chain 2026: How Gemini Vision Reshapes Produce Quality\nAlbertsons AI Supply Chain 2026: How Gemini Vision Reshapes Produce Quality - Business technology news\n\nLONDON, May 14, 2026 \u2014 Albertsons Companies, Inc. (NYSE: ACI) on 13 May 2026 announced the deployment of a patent-pending Intelligent Quality Control tool that uses Google Cloud's Gemini Enterprise platform \u2014 including Vision AI and Gemini models \u2014 to standardise produce inspections across its distribution centres. [...] \n## Executive Summary\n\u2022 The tool is powered by Google C",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Albertsons adds McDonald\u2019s CIO Brian Rice to board By Investing.com",
+          "url": "https://au.investing.com/news/company-news/albertsons-adds-mcdonalds-cio-brian-rice-to-board-93CH-4283718",
+          "domain": "au.investing.com",
+          "snippet": "\"Brian is a proven technology and transformation leader who understands how to translate digital innovation into measurable business results,\" said Susan Morris, CEO of Albertsons Companies. \"His deep expertise in modern platforms, data and AI, cybersecurity, and digital customer experiences will be invaluable as we continue to advance our business strategy and our big bets in technology and AI.\" [...] Rice said he looks forward to working with the board and management team to advance the company\u2019s focus on digital, technology and AI.\n\nAlbertsons operate",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "Albertsons becomes first retailer to use Google Cloud's AI agent",
+          "url": "https://www.digitalcommerce360.com/2025/09/10/albertsons-first-retailer-to-use-google-cloud-new-ai-agent",
+          "domain": "digitalcommerce360.com",
+          "snippet": "# Albertsons becomes first retailer to use Google Cloud's new conversational AI solution\nThe conversational AI agent, which Google Cloud created to work with Google\u2019s Vertex AI platform, is designed for business-to-consumer (B2c) retail use cases. Among the outcomes it is meant to drive, Google cited personalization, streamlined operations and revenue.",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "At Albertsons, the Chatbot Helps You Shop and the AI Keeps It Fresh | Deployed",
+          "url": "https://www.aimmediahouse.com/market-industry/at-albertsons-the-chatbot-helps-you-shop-and-the-ai-keeps-it-fresh",
+          "domain": "aimmediahouse.com",
+          "snippet": "# At Albertsons, the Chatbot Helps You Shop and the AI Keeps It Fresh\n## The brief\nThe tool sits inside the search bar of Albertsons\u2019 banner apps, including Albertsons, Safeway, and Shaw\u2019s. It was developed in partnership with Google Cloud using the Vertex AI platform and Gemini models. According to Albertsons, more than 85 percent of conversations with the assistant begin with open-ended or exploratory questions, showing that customers are using it less like a search engine and more like a digital store clerk. [...] \n## A New Day After Kroger\nThat separ",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "Google Cloud launches Conversational Commerce agent with Albertsons | Drug Store News",
+          "url": "https://drugstorenews.com/google-cloud-launches-conversational-commerce-agent-albertsons",
+          "domain": "drugstorenews.com",
+          "snippet": "# Google Cloud launches Conversational Commerce agent with Albertsons\nGoogle Cloud is unveiling Conversational Commerce agent, a new AI-powered application on Vertex AI that provides an advanced product discovery experience for business-to-consumer retailers. As AI rapidly reshapes the retail landscape, this tool will offer retailers new ways to personalize experiences, streamline operations and drive revenue, the company said. [...] Conversational Commerce agent builds upon a long-standing partnership between Albertsons and Google Cloud focused on using",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Albertsons Companies case study | Google Cloud",
+          "url": "https://cloud.google.com/customers/albertsons",
+          "domain": "cloud.google.com",
+          "snippet": "Grocery retailer Albertsons Companies checked data unification off its list with BigQuery, then applied Gemini platform and Vision AI to automate product quality inspections. The result: piping-hot data insights to improve the supply chain, better business decision-making, and fresher produce for customers. [...] That\u2019s where AI fit the bill perfectly. Newton and team set up Gemini platform to compare similar recipes across the entire company to standardize the recipes and improve the overall quality of that data. With that complete, Albertsons Companies",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "Albertsons Companies case study | Google Cloud",
+          "url": "https://cloud.google.com/customers/albertsons?hl=es-419",
+          "domain": "cloud.google.com",
+          "snippet": "Grocery retailer Albertsons Companies checked data unification off its list with BigQuery, then applied Gemini platform and Vision AI to automate product quality inspections. The result: piping-hot data insights to improve the supply chain, better business decision-making, and fresher produce for customers. [...] To achieve that needed flexibility in their multi-billion-dollar supply chain, and in the way the company operates, Albertsons chose modern, cloud-based applications that could easily interact with other solutions.\n\nAlbertsons Companies first co",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Albertsons Boosts Supply Chain Efficiency with Google Cloud Integration | Welcome.AI",
+          "url": "https://www.welcome.ai/content/albertsons-boosts-supply-chain-efficiency-with-google-cloud-integration",
+          "domain": "welcome.ai",
+          "snippet": "# Albertsons Boosts Supply Chain Efficiency with Google Cloud Integration\n## Summary\nAlbertsons Companies, a leading grocery retailer, faced challenges in managing vast amounts of inventory data across its 2,200+ stores. By deploying Google Cloud's BigQuery, Gemini platform, and Vision AI, they created an AI-powered Intelligent Quality Control tool, resulting in improved supply chain efficiency and enhanced product quality for customers. [...] \n## Solution\nAlbertsons Companies implemented BigQuery to unify inventory data from stores, distribution centers",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "60718188-94f7-49cd-97a6-7639f5d36b72",
+      "created_at": "2026-12-09T15:59:33Z",
+      "source_mode": "target_account",
+      "trigger_source": "batch_reprocess",
+      "company_name": "Costco",
+      "domain": "costco.com",
+      "contact_name": null,
+      "contact_email": null,
+      "contact_title": null,
+      "is_disqualified": false,
+      "disqualification_reason": null,
+      "sec_data": {
+        "matched": true,
+        "cik": "0000909832",
+        "official_name": "COSTCO WHOLESALE CORP /NEW",
+        "ticker": "COST",
+        "sic_description": "Retail-Variety Stores",
+        "revenue_usd_billions": 303.15,
+        "revenue_usd_exact": 303154000000,
+        "revenue_period_end": "2026-08-30",
+        "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_10k_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+        "latest_10k_date": "2026-10-07",
+        "recent_filings": [
+          {
+            "form": "8-K",
+            "filing_date": "2026-11-10",
+            "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000134/cost-20261107.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-10-16",
+            "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000100/cost-20261013.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "10-K",
+            "filing_date": "2026-10-07",
+            "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+            "description": "10-K"
+          }
+        ],
+        "note": null
+      },
+      "estimated_revenue_usd_billions": 303.15,
+      "signals": [
+        {
+          "category": "financial_scale",
+          "title": "Costco Annual Revenue",
+          "evidence_snippet": "Costco Wholesale Corp reported revenue of 303.15 billion for the period ending 2026-08-30.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+          "source_domain": "sec.gov",
+          "date": "2026-10-07",
+          "confidence": "high"
+        },
+        {
+          "category": "gcp_cloud",
+          "title": "Costco Unified Data Platform with Google Cloud",
+          "evidence_snippet": "In partnership with Accenture, Costco chose Google Cloud's data and AI platform (including Vertex AI and Gemini) to create a Unified Data Platform.",
+          "source_url": "https://www.linkedin.com/posts/neelachaudhari_new-way-now-costco-processes-bulk-size-data-activity-7392643347892518914-nYLV",
+          "source_domain": "linkedin.com",
+          "date": null,
+          "confidence": "high"
+        },
+        {
+          "category": "ai_initiative",
+          "title": "Vertex AI Search for Retail Integration",
+          "evidence_snippet": "Improving was engaged by Costco, the third largest retailer in the world, to enhance their e-commerce search functionality using Google's Vertex AI Search for Retail.",
+          "source_url": "https://assets.ctfassets.net/0vvalmm98slw/1yoAOF2pWXZ4M4xZItJcP0/91cea985ba90324be598c554f882eaec/Costco-Vertex_AI_Search_for_Retail_Integration_Case_Study.pdf",
+          "source_domain": "assets.ctfassets.net",
+          "date": null,
+          "confidence": "high"
+        },
+        {
+          "category": "exec_trigger",
+          "title": "EVP and CIDO Javier Polit Technology Leadership",
+          "evidence_snippet": "EVP and CIDO Javier Polit runs technology and digital, reporting to CEO Ron Vachris (Oct 2026)",
+          "source_url": "https://imagine.ai/research/costco",
+          "source_domain": "imagine.ai",
+          "date": "2026-10-01",
+          "confidence": "high"
+        },
+        {
+          "category": "legacy_debt",
+          "title": "Reliance on AS400 Systems",
+          "evidence_snippet": "Why Does Costco Use the AS400 System? Compatibility with legacy applications crucial for Costco's existing software ecosystem.",
+          "source_url": "https://inbox.abpg.com/fetch.php/OKAOLC/702165/as400-tutorial-costco-system.pdf",
+          "source_domain": "inbox.abpg.com",
+          "date": null,
+          "confidence": "high"
+        }
+      ],
+      "executive_brief": {
+        "so_what": "Costco manages 303.15 billion in annual revenue while maintaining critical legacy AS400 systems. Our AppMod.AI platform provides a fixed-bid approach to modernize these legacy applications. This allows your team to migrate core systems while focusing resources on your Google Cloud Unified Data Platform.",
+        "why_now": "With the 2026 mandate to modernize digital infrastructure under CIDO Javier Polit, addressing technical debt is a priority for the current fiscal year. Fixed-bid modernization removes the financial risk typically associated with legacy system migration.",
+        "buying_committee_roles": [
+          "EVP and Chief Information and Digital Officer",
+          "Chief Technology Officer",
+          "VP of Enterprise Architecture",
+          "VP of E-commerce"
+        ],
+        "tailored_opener": "I am reaching out to discuss how our fixed-bid AppMod.AI service can modernize your legacy AS400 systems. This approach complements your current Google Cloud Unified Data Platform initiative by reducing technical debt."
+      },
+      "score_breakdown": {
+        "total_score": 100,
+        "tier": "Tier 1 (Priority)",
+        "routing_queue": "Enterprise AE + Presales Architect",
+        "recommended_play": "AppMod.AI \u2014 Fixed-Bid Legacy Modernization PoV",
+        "components": [
+          {
+            "key": "revenue_icp",
+            "label": "Revenue ICP Fit",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Verified $303.15B revenue ($50B+ Fortune 100 mega-enterprise scale)."
+          },
+          {
+            "key": "legacy_debt",
+            "label": "Legacy Debt / AppMod.AI",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Direct verified legacy modernization signal (1 cited) aligns with AppMod.AI."
+          },
+          {
+            "key": "gcp_ai",
+            "label": "GCP Cloud & AI",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Multi-signal Google Cloud + AI momentum (2 GCP, 2 AI verified)."
+          },
+          {
+            "key": "buying_trigger",
+            "label": "Buying Window / Exec",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Active CTO/CIO/AI leadership mandate + 2025/2026 transformation catalyst (1 leadership citations)."
+          }
+        ]
+      },
+      "hubspot_sync": {
+        "mode": "dry_run",
+        "company_action": "dry_run_upsert",
+        "hubspot_company_id": null,
+        "hubspot_company_url": null,
+        "contact_action": null,
+        "hubspot_contact_id": null,
+        "hubspot_contact_url": null,
+        "associated": false,
+        "properties_written": {
+          "name": "COSTCO WHOLESALE CORP /NEW",
+          "domain": "costco.com",
+          "revops_icp_score": 100,
+          "revops_tier": "Tier 1 (Priority)",
+          "revops_recommended_play": "AppMod.AI \u2014 Fixed-Bid Legacy Modernization PoV",
+          "revops_signal_summary": "Costco manages 303.15 billion in annual revenue while maintaining critical legacy AS400 systems. Our AppMod.AI platform provides a fixed-bid approach to modernize these legacy applications. This allows your team to migrate core systems while focusing resources on your Google Cloud Unified Data Platform.",
+          "revops_buying_hook": "I am reaching out to discuss how our fixed-bid AppMod.AI service can modernize your legacy AS400 systems. This approach complements your current Google Cloud Unified Data Platform initiative by reducing technical debt.",
+          "revops_last_enriched_at": "2026-12-09T15:59:38Z",
+          "annualrevenue": "303154000000",
+          "industry": "RETAIL"
+        },
+        "contact_properties_written": {},
+        "synced_at": "2026-12-09T15:59:38Z",
+        "error": null
+      },
+      "slack_alert": {
+        "mode": "dry_run",
+        "sent": false,
+        "reason": "Delivered to #revops-account-alerts.",
+        "http_status": null,
+        "payload": null,
+        "sent_at": "2026-12-09T15:59:39Z"
+      },
+      "telemetry": {
+        "latency_ms": 6991,
+        "collector_latency_ms": 1328,
+        "llm_latency_ms": 4070,
+        "verified_citations_count": 5,
+        "dropped_unverified_count": 0,
+        "dropped_stale_count": 0,
+        "collected_urls_count": 19,
+        "prompt_tokens": 5385,
+        "output_tokens": 1019,
+        "total_tokens": 6404,
+        "gemini_cost_usd": 0.000946,
+        "tavily_cost_usd": 0.02,
+        "estimated_cost_usd": 0.020946,
+        "model_used": "gemini-3.1-flash-lite",
+        "fast_gated": false,
+        "cached": false
+      },
+      "collected_sources": [
+        {
+          "bucket": "exec_trigger",
+          "title": "Costco Bolsters AI Adoption and Digital Transformation as Online Sales and Membership Growth Surge in fiscal Q2-2026 - InfotechLead",
+          "url": "https://infotechlead.com/cio/costco-bolsters-ai-adoption-and-digital-transformation-as-online-sales-and-membership-growth-surge-in-fiscal-q2-2026-94210",
+          "domain": "infotechlead.com",
+          "snippet": "Wholesale retail giant Costco is intensifying its investment in artificial intelligence and digital technologies as part of a broader transformation strategy aimed at improving member experience, boosting e-commerce growth, and strengthening operational efficiency.\n\nDuring the company\u2019s fiscal Q2-2026 earnings call held on March 5, the retailer reported strong financial results alongside rapid growth in digital engagement and technology-driven initiatives across its operations. [...] AI-driven personalization boosts e-commerce sales\n\nA key element of Cos",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "How Costco uses Google Cloud's AI to create a Unified Data Platform | Phillipa Notaro posted on the topic | LinkedIn",
+          "url": "https://www.linkedin.com/posts/phillipanotaro_costco-googlecloud-vertexai-activity-7393591680819691520-621C",
+          "domain": "linkedin.com",
+          "snippet": "Sign inJoin nowImage 1\n\nHow Costco uses Google Cloud's AI to create a Unified Data Platform\n\nThis title was summarized by AI from the post below.\n\nImage 2: View profile for Phillipa Notaro\n\nPhillipa Notaro\n\n 3mo\n*   Report this post [...] \nHarish Rao, Global VP of Data and Analytics for Costco Wholesale, shares how they are building a member 360 view to deliver superior experiences and value across every channel, from in-person to the mobile app. In partnership with Accenture, Costco chose Google Cloud's data and AI platform (including Vertex AI and Gemi",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "How Costco Uses AI: Pharmacy Inventory and Product Pages",
+          "url": "https://imagine.ai/enterprise-ai-diffusion-report/costco",
+          "domain": "imagine.ai",
+          "snippet": "# Costco\n## Their approach to AI\nThe models\n\nCostco has not named the models behind its AI; Constellation Research reported Google Cloud's Vertex AI in Dec 2025, and Gary Millerchip named Gemini, Anthropic and OpenAI in Sep 2026 as the AI search tools sending shoppers to costco.com.\n\nThe reach\n\nCostco has not said how many of its 355,000 employees use AI tools, and Ron Vachris said in May 2026 that AI has not displaced anyone at Costco because the business is growing faster.\n\nThe catch [...] \n## Snapshot\nNone named\n\nAI built into pharmacy, gas and e-comm",
+          "published_date": null
+        },
+        {
+          "bucket": "legacy_debt",
+          "title": "Technology Integration Challenges in Costco's Legacy Systems - academiaresearcher.com",
+          "url": "https://academiaresearcher.com/technology-integration-challenges-in-costcos-legacy-systems",
+          "domain": "academiaresearcher.com",
+          "snippet": "# Technology Integration Challenges in Costco\u2019s Legacy Systems\n## The Role of Legacy Systems in Costco\u2019s Retail Ecosystem\n### Strategic Reliance Versus Operational Constraints\nMoreover, the high cost and complexity of maintaining aging infrastructure divert resources from forward-looking investments. System downtime risks, limited vendor support, and scarce talent for obsolete programming languages such as COBOL and RPG further compound these challenges. [...] \n## Core Challenges in Integrating New Technologies\n### Integration Complexity and Customizatio",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "How Costco Uses AI: Pharmacy Inventory and Product Pages",
+          "url": "https://imagine.ai/research/costco",
+          "domain": "imagine.ai",
+          "snippet": "# Costco\n## Snapshot\nNo named AI chief\n\nEVP and CIDO Javier Polit runs technology and digital, reporting to CEO Ron Vachris (Oct 2026)\n\nPlatform\n\nNone named\n\nAI built into pharmacy, gas and e-commerce systems; IT runs on a Microsoft Azure hybrid cloud (Oct 2026)\n\nModels\n\nNot disclosed\n\nGoogle Cloud Vertex AI reported by Constellation Research (Dec 2025), not confirmed by Costco\n\nReach\n\nNot disclosed\n\nNo employee-wide AI assistant announced as of Oct 2026\n\nUse cases\n\nPharmacy, gas, product pages, accounting and IT [...] \n### Key findings\n2. Costco has no ",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "How Costco uses AI and Google Cloud for member 360 view | Neela Chaudhari posted on the topic | LinkedIn",
+          "url": "https://www.linkedin.com/posts/neelachaudhari_new-way-now-costco-processes-bulk-size-data-activity-7392643347892518914-nYLV",
+          "domain": "linkedin.com",
+          "snippet": "# How Costco uses AI and Google Cloud for member 360 view\nIn partnership with Accenture, Costco chose Google Cloud's data and AI platform (including Vertex AI and Gemini) to create a Unified Data Platform. This new foundation cuts the time to create new member audiences from weeks to just 30 minutes! As Harish states: \"The expectation is to double the company over the next decade... The business model goes back to how we drive more value to our members and suppliers.\" AI capabilities will be crucial for this next phase of growth. [...] \n## More Relevant ",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "How Costco uses AI with Google Cloud and Accenture for growth | Alberto Oppenheimer posted on the topic | LinkedIn",
+          "url": "https://www.linkedin.com/posts/albertooppenheimer_accenture-googlecloud-dataanalytics-activity-7393609384104210432-Dk2j",
+          "domain": "linkedin.com",
+          "snippet": "Member 360, Google Cloud partnership, AI innovation, and business growth! Costco Wholesale is transforming its member experience by processing bulk-size data with AI. Global VP Harish Rao shares how they are delivering superior experiences and value across every channel, from in-person to the mobile app. Accenture's expertise was instrumental in helping Costco implement Google Cloud's data and AI platform (including Vertex AI and Gemini) to create their Unified Data Platform.",
+          "published_date": null
+        },
+        {
+          "bucket": "legacy_debt",
+          "title": "As400 Tutorial Costco System",
+          "url": "https://inbox.abpg.com/fetch.php/OKAOLC/702165/as400-tutorial-costco-system.pdf",
+          "domain": "inbox.abpg.com",
+          "snippet": "# Understanding the AS400 System and Its Relevance to Costco\n## Why Does Costco Use the AS400 System?\n\\- High availability and uptime ensuring uninterrupted retail operations. - Security features protecting sensitive customer and corporate data. - Compatibility with legacy applications crucial for Costco\u2019s existing software ecosystem. - Integration capabilities with modern systems through middleware and APIs.\n\nUnderstanding the AS400 system is vital for Costco's IT staff and third-party vendors involved in maintaining, developing, or upgrading their ente",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "10 Costco IT leaders | Instant Expert",
+          "url": "https://instant.expert/experts/costco-it-leaders",
+          "domain": "instant.expert",
+          "snippet": "# 10 Costco IT leaders\nFrom Costco Wholesale's Chief Technology Officer down to IT directors for networking, ServiceNow and Costco Wholesale Japan's information systems, all ten Costco IT leaders here hold current Costco titles, and seven show only Costco roles on their records. That mix suits a retailer working through ecommerce platform choices, LTL and fulfillment systems, network infrastructure or IT portfolio planning across international markets.\n## Professionals to explore\n01. 01 [...] \n### Torsten Lubach\n    \n    LinkedIn\n    \n    Experience: Chi",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "How Costco uses AI and Google Cloud to boost member experience | Oliver A. posted on the topic | LinkedIn",
+          "url": "https://www.linkedin.com/posts/oliveralocue_new-way-now-costco-processes-bulk-size-data-activity-7393643321778163712-uJzC",
+          "domain": "linkedin.com",
+          "snippet": "# How Costco uses AI and Google Cloud to boost member experience\nMember 360, Google Cloud partnership, AI innovation, and business growth! Costco Wholesale is transforming its member experience by processing bulk-size data with AI. Global VP Harish Rao shares how they are delivering superior experiences and value across every channel, from in-person to the mobile app. Accenture's expertise was instrumental in helping Costco implement Google Cloud's data and AI platform (including Vertex AI and Gemini) to create their Unified Data Platform. [...] This new",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "How Costco Wholesale Is Upskilling Its AI Workforce | GenAI & Agentic AI Blog | aiminds.school",
+          "url": "https://www.aiminds.school/blog/how-fortune50-costco-wholesale-upskilling-ai-workforce",
+          "domain": "aiminds.school",
+          "snippet": "# How Costco Wholesale Is Upskilling Its AI Workforce\nThe largest US employers are treating AI skills as infrastructure\u2014not a side project. At organizations such as Costco Wholesale, the strategic question is how to raise capability across tens or hundreds of thousands of roles without turning governance into a bottleneck. This article outlines how Fortune-scale companies typically approach AI workforce upskilling, using Costco Wholesale as the framing example. [...] \n## Why Costco Wholesale Is Investing in AI Fluency\nGenerative AI shortened the path fro",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Costco Wholesale Corporation Executives & Leadership Team",
+          "url": "https://exa.ai/websets/directory/costco-executives",
+          "domain": "exa.ai",
+          "snippet": "Official website: \n\nLeads Costco enterprise strategy and operations; his long operating and merchandising experience directly informs companywide execution.\n\nCostco executive officer since 2016; director since February 2022. Previously President and COO (2022\u2013December 2023), EVP Merchandising (2016\u2013January 2022), SVP Real Estate Development (2015\u20132016), and SVP/GM Northwest Region (2010\u20132015); earlier held 28 years of warehouse-operations management roles. [...] Previously Senior Vice President, Merchandising\u2014Foods and Sundries (2023\u2013March 2026), and Sen",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "Case Study",
+          "url": "https://assets.ctfassets.net/0vvalmm98slw/1yoAOF2pWXZ4M4xZItJcP0/91cea985ba90324be598c554f882eaec/Costco-Vertex_AI_Search_for_Retail_Integration_Case_Study.pdf",
+          "domain": "assets.ctfassets.net",
+          "snippet": "# Costco\n## PROJECT\nVertex AI Search for Retail Integration Case Study\n\n## OVERVIEW\n\nImproving was engaged by Costco, the third largest retailer in the world, to enhance their e- commerce search functionality using Google's Vertex AI Search for Retail. The project aimed to replace Costco's existing search system with a more advanced, revenue-optimized solution. [...] The partnership between Improving, Google, and Costco focused on integrating the Vertex AI technology into Costco's online ecosystem, ensuring scalability and better search relevance. The pr",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Costco\u2026 Org Chart: 248 Decision Makers & Contacts | Zeliq",
+          "url": "https://www.zeliq.com/company/united-states/retail/retail/costco-wholesale",
+          "domain": "zeliq.com",
+          "snippet": "# Organizational Chart of Costco Wholesale\n\u00d76 Directors 3 job titles Director of Risk Management \u00b7 Accounting Director \u00b7 Financial Director\n\nHiring This department is actively hiring right now.\n\n\u00d72 C-Level 2 job titles CTO \u00b7 Chief Information Security Officer\n\n\u00d713 Directors 13 job titles Associate Director of Technology \u00b7 Data Platforms Director \u00b7 Director Enterprise Architecture \u00b7 \u2026\n\nManagers 1 job title Cloud Security Lead\n\nHiring This department is actively hiring right now. [...] \n## Decision makers at Costco Wholesale by function\n### Tech & product\n",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "Costco and Google Cloud partner on AI and data analytics for member 360 view. | Dain Hansen posted on the topic | LinkedIn",
+          "url": "https://www.linkedin.com/posts/hansendain_costco-googlecloud-vertexai-activity-7393688161794744320-gxUF",
+          "domain": "linkedin.com",
+          "snippet": "This new foundation cuts the time to create new member audiences from weeks to just 30 minutes! As Harish states: \"The expectation is to double the company over the next decade... The business model goes back to how we drive more value to our members and suppliers.\" AI capabilities will be crucial for this next phase of growth. #Costco#GoogleCloud#VertexAI#Gemini#DataAnalytics#RetailTech#DigitalTransformation\n*   Image 2: No alternative text description for this image",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "How Costco uses Google Cloud and AI for member 360 view | Angela Soares posted on the topic | LinkedIn",
+          "url": "https://www.linkedin.com/posts/angeladsoares_costco-googlecloud-vertexai-activity-7393713341233287168-0MYC",
+          "domain": "linkedin.com",
+          "snippet": "This new foundation cuts the time to create new member audiences from weeks to just 30 minutes! As Harish states: \"The expectation is to double the company over the next decade... The business model goes back to how we drive more value to our members and suppliers.\" AI capabilities will be crucial for this next phase of growth. #Costco#GoogleCloud#VertexAI#Gemini#DataAnalytics#RetailTech#DigitalTransformation\n    *   Image 7: No alternative text description for this image",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "16dd0504-6fcb-4c11-9009-d15c974500b5",
+      "created_at": "2026-12-09T15:59:23Z",
+      "source_mode": "target_account",
+      "trigger_source": "batch_reprocess",
+      "company_name": "Kroger",
+      "domain": "kroger.com",
+      "contact_name": null,
+      "contact_email": null,
+      "contact_title": null,
+      "is_disqualified": false,
+      "disqualification_reason": null,
+      "sec_data": {
+        "matched": true,
+        "cik": "0000056873",
+        "official_name": "KROGER CO",
+        "ticker": "KR",
+        "sic_description": "Retail-Grocery Stores",
+        "revenue_usd_billions": 147.64,
+        "revenue_usd_exact": 147642000000,
+        "revenue_period_end": "2026-01-31",
+        "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_10k_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/kr-20260131x10k.htm",
+        "latest_10k_date": "2026-03-31",
+        "recent_filings": [
+          {
+            "form": "8-K",
+            "filing_date": "2026-12-03",
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_8k.htm",
+            "description": "FORM 8-K"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-10-20",
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926117103/tm2627753d1_8k.htm",
+            "description": "FORM 8-K"
+          },
+          {
+            "form": "10-K",
+            "filing_date": "2026-03-31",
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/kr-20260131x10k.htm",
+            "description": "10-K"
+          }
+        ],
+        "note": null
+      },
+      "estimated_revenue_usd_billions": 147.64,
+      "signals": [
+        {
+          "category": "financial_scale",
+          "title": "Kroger Annual Revenue",
+          "evidence_snippet": "The Kroger Co. reported revenue of 147.64 billion dollars for the period ending January 31, 2026.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/kr-20260131x10k.htm",
+          "source_domain": "sec.gov",
+          "date": "2026-03-31",
+          "confidence": "high"
+        },
+        {
+          "category": "exec_trigger",
+          "title": "Kroger Appoints First Chief Data and AI Officer",
+          "evidence_snippet": "Kroger created a chief data and AI officer role to lead advanced AI efforts across company operations and elevated Milen Mahadevan, president and CEO of 84.51, to the position.",
+          "source_url": "https://www.ciodive.com/news/kroger-names-chief-data-ai-officer/814083",
+          "source_domain": "ciodive.com",
+          "date": null,
+          "confidence": "high"
+        },
+        {
+          "category": "gcp_cloud",
+          "title": "Kroger Expands Google Cloud Partnership for Gemini Enterprise",
+          "evidence_snippet": "The Kroger Co. announced an expanded relationship with Google Cloud to use the Gemini Enterprise for Customer Experience solution to support its customer experience transformation.",
+          "source_url": "https://ir.kroger.com/news/news-details/2026/Kroger-Scales-Generative-AI-Strategy-with-Google-Cloud-to-Drive-Digital-Growth-and-Personalization/default.aspx",
+          "source_domain": "ir.kroger.com",
+          "date": "2026-01-11",
+          "confidence": "high"
+        },
+        {
+          "category": "ai_initiative",
+          "title": "Kroger Deploys Agentic AI Shopping Assistant",
+          "evidence_snippet": "The AI features of the shopping assistant tool include agentic integration that enables the assistant to complete complex tasks based on a single instruction, converting requests into shoppable ingredient lists.",
+          "source_url": "https://www.grocerydive.com/news/kroger-ai-google-gemini-shopping-assistant-technology-associate-platform-sage-nrf-2026/809435",
+          "source_domain": "grocerydive.com",
+          "date": null,
+          "confidence": "high"
+        }
+      ],
+      "executive_brief": {
+        "so_what": "Kroger generated 147.64 billion dollars in annual revenue while scaling agentic AI shopping assistants. We provide the technical delivery expertise to accelerate your Gemini Enterprise and Vertex AI deployments. Our team ensures your Google Cloud initiatives meet production performance standards.",
+        "why_now": "The appointment of a dedicated Chief Data and AI Officer signals a shift toward scaling enterprise AI operations in 2026. We are positioned to support your expanded Gemini Enterprise roadmap.",
+        "buying_committee_roles": [
+          "Chief Data and AI Officer",
+          "Chief Information Officer",
+          "VP of Digital Commerce",
+          "Head of Data Engineering"
+        ],
+        "tailored_opener": "I am following your progress with the Gemini Enterprise shopping assistant. I would like to discuss how we can support your team in scaling these agentic AI deployments on Google Cloud."
+      },
+      "score_breakdown": {
+        "total_score": 87,
+        "tier": "Tier 1 (Priority)",
+        "routing_queue": "Enterprise AE + Presales Architect",
+        "recommended_play": "Google Cloud / Gemini Enterprise FSR Co-Sell",
+        "components": [
+          {
+            "key": "revenue_icp",
+            "label": "Revenue ICP Fit",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Verified $147.64B revenue ($50B+ Fortune 100 mega-enterprise scale)."
+          },
+          {
+            "key": "legacy_debt",
+            "label": "Legacy Debt / AppMod.AI",
+            "points": 12,
+            "max_points": 25,
+            "rationale": "$148B Fortune 100 brownfield enterprise integration baseline (no direct COBOL/mainframe citation)."
+          },
+          {
+            "key": "gcp_ai",
+            "label": "GCP Cloud & AI",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Multi-signal Google Cloud + AI momentum (1 GCP, 2 AI verified)."
+          },
+          {
+            "key": "buying_trigger",
+            "label": "Buying Window / Exec",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Active CTO/CIO/AI leadership mandate + 2025/2026 transformation catalyst (1 leadership citations)."
+          }
+        ]
+      },
+      "hubspot_sync": {
+        "mode": "dry_run",
+        "company_action": "dry_run_upsert",
+        "hubspot_company_id": null,
+        "hubspot_company_url": null,
+        "contact_action": null,
+        "hubspot_contact_id": null,
+        "hubspot_contact_url": null,
+        "associated": false,
+        "properties_written": {
+          "name": "KROGER CO",
+          "domain": "kroger.com",
+          "revops_icp_score": 87,
+          "revops_tier": "Tier 1 (Priority)",
+          "revops_recommended_play": "Google Cloud / Gemini Enterprise FSR Co-Sell",
+          "revops_signal_summary": "Kroger generated 147.64 billion dollars in annual revenue while scaling agentic AI shopping assistants. We provide the technical delivery expertise to accelerate your Gemini Enterprise and Vertex AI deployments. Our team ensures your Google Cloud initiatives meet production performance standards.",
+          "revops_buying_hook": "I am following your progress with the Gemini Enterprise shopping assistant. I would like to discuss how we can support your team in scaling these agentic AI deployments on Google Cloud.",
+          "revops_last_enriched_at": "2026-12-09T15:59:28Z",
+          "annualrevenue": "147642000000",
+          "industry": "RETAIL"
+        },
+        "contact_properties_written": {},
+        "synced_at": "2026-12-09T15:59:28Z",
+        "error": null
+      },
+      "slack_alert": {
+        "mode": "dry_run",
+        "sent": false,
+        "reason": "Delivered to #revops-account-alerts.",
+        "http_status": null,
+        "payload": null,
+        "sent_at": "2026-12-09T15:59:29Z"
+      },
+      "telemetry": {
+        "latency_ms": 6635,
+        "collector_latency_ms": 736,
+        "llm_latency_ms": 4274,
+        "verified_citations_count": 4,
+        "dropped_unverified_count": 0,
+        "dropped_stale_count": 0,
+        "collected_urls_count": 14,
+        "prompt_tokens": 4347,
+        "output_tokens": 865,
+        "total_tokens": 5212,
+        "gemini_cost_usd": 0.000781,
+        "tavily_cost_usd": 0.02,
+        "estimated_cost_usd": 0.020781,
+        "model_used": "gemini-3.1-flash-lite",
+        "fast_gated": false,
+        "cached": false
+      },
+      "collected_sources": [
+        {
+          "bucket": "exec_trigger",
+          "title": "Kroger names chief data and AI officer | CIO Dive",
+          "url": "https://www.ciodive.com/news/kroger-names-chief-data-ai-officer/814083",
+          "domain": "ciodive.com",
+          "snippet": "# Dive Brief:\n- Kroger this week created a chief data and AI officer role to lead advanced AI efforts across company operations, according to a company spokesperson. The company elevated Milen Mahadevan, president and CEO of retail data science company and Kroger subsidiary 84.51\u02da, to the position. Mahadevan will report to Yael Cosset, EVP and chief digital and technology officer at Kroger. [...] \n# Dive Insight:\nIn his new role as Kroger\u2019s chief data and AI officer, Mahadevan will focus on developing agentic capabilities for the grocer and work closely ",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "Kroger Expands Google Cloud AI Partnership Nationwide",
+          "url": "https://finance.yahoo.com/news/kroger-expands-google-cloud-ai-120056365.html",
+          "domain": "finance.yahoo.com",
+          "snippet": "This article first appeared on GuruFocus.\n\nKroger (NYSE:KR) has expanded its partnership with Google (NASDAQ:GOOG) Cloud to deploy Gemini Enterprise nationwide for customer experience, as the grocer looks to deepen AI-driven personalization across its digital shopping platforms. The initiative reflects Kroger's broader push to scale generative AI capabilities, with management positioning these tools as a way to enhance how customers plan, shop, and engage with the brand digitally. [...] As part of the rollout, Kroger is introducing integrated shopping an",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Kroger taps Google Gemini, announces more key AI moves | Grocery Dive",
+          "url": "https://www.grocerydive.com/news/kroger-ai-google-gemini-shopping-assistant-technology-associate-platform-sage-nrf-2026/809435",
+          "domain": "grocerydive.com",
+          "snippet": "The AI features of the shopping assistant tool include agentic integration that enables the \u201cassistant\u201d to complete complex tasks based on a single instruction. The tool can convert a customer request into a guided recipe with a shoppable ingredient list and can make recommendations based on Kroger\u2019s proprietary data, real-time assortment, pricing and product availability. [...] Kroger also announced it will deploy Google\u2019s Customer Experience Agent Studio to analyze interactions and intent on calls made by customers to stores. According to Kroger, this ",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Progressive Grocer: Kroger CIO Reveals Multi-Layered AI Strategy - 84.51\u00b0",
+          "url": "https://www.8451.com/knowledge-hub/news/progressive-grocer-kroger-cio-reveals-multi-layered-ai-strategy",
+          "domain": "8451.com",
+          "snippet": "\u201cI think that everyone hears about AI, but few people really understand what it means,\u201d said Kroger CIO Jim Clendenen during his session last week at GroceryTech with Editor-in-Chief Emily Crowe. [...] To better navigate the world of AI, Clendenen said that the national grocer recently named Milen Mahadevan, president of its 84.51\u00b0 analytics unit, to be its chief data and AI officer. It\u2019s only been a few months and under his leadership, Kroger has already launched an \u201cAI driver\u2019s license\u201d training program for associates that ensures responsible adoption ",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "The Kroger Co. - Kroger Scales Generative AI Strategy with Google Cloud to Drive Digital Growth and Personalization",
+          "url": "https://ir.kroger.com/news/news-details/2026/Kroger-Scales-Generative-AI-Strategy-with-Google-Cloud-to-Drive-Digital-Growth-and-Personalization/default.aspx",
+          "domain": "ir.kroger.com",
+          "snippet": "CINCINNATI and SUNNYVALE, Calif., Jan. 11, 2026 /PRNewswire/ -- The Kroger Co. (NYSE: KR) today announced an expanded relationship with Google Cloud. The leading grocery chain will use the Gemini Enterprise for Customer Experience (CX) solution to support its customer experience transformation, combining cutting-edge technology with the care, food knowledge and understanding customers expect from Kroger \u2013 all into a new personal shopping assistant. [...] \"Kroger is pioneering the future of commerce by embracing true generative and agentic AI at the heart",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "'Data Science And AI Aren't Silver Bullets': Kroger's First Chief Data And AI Officer On Closing The Impact Gap - 84.51\u00b0",
+          "url": "https://www.8451.com/knowledge-hub/news/data-science-and-ai-arent-silver-bullets-krogers-first-chief-data-and-ai",
+          "domain": "8451.com",
+          "snippet": "Milen Mahadevan discussed with CIO News tapping into Kroger\u2019s data treasure trove, moving beyond AI pilots, and why people are the centerpiece to any successful AI strategy.\n\nChief Data and AI Officers are emerging as central figures in the race to turn potentially decades of rich operational and customer information into business impact.\n\nEarlier this month, Kroger named Milen Mahadevan, currently president and CEO of its 84.51\u00b0 subsidiary, as also the company\u2019s first CDAO. [...] As CDAO, Milen oversees all of Kroger\u2019s data and AI teams, and works close",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Kroger Scales Generative AI Strategy with Google Cloud to Drive Digital Growth and Personalization",
+          "url": "https://www.prnewswire.com/news-releases/kroger-scales-generative-ai-strategy-with-google-cloud-to-drive-digital-growth-and-personalization-302657659.html",
+          "domain": "prnewswire.com",
+          "snippet": "Accessibility Statement Skip Navigation\n\n# Kroger Scales Generative AI Strategy with Google Cloud to Drive Digital Growth and Personalization\n\nThe Kroger Co. Logo (PRNewsfoto/The Kroger Co.)\n\n## News provided by\n\n The Kroger Co. \n\nJan 11, 2026, 10:00 ET\n\n## Share this article\n\nShare this article\n\nKroger will use Google Cloud new agentic platform, Gemini Enterprise for Customer Experience, to simplify and transform how customers shop and eat [...] In addition to deploying Gemini Enterprise for CX, Kroger will also use Customer Experience Agent Studio to a",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Kroger Elevates 84.51\u00b0 Leader To Run AI Strategy | Fast Five Shorts",
+          "url": "https://www.youtube.com/watch?v=eQGYZZf-3wE",
+          "domain": "youtube.com",
+          "snippet": "# Kroger Elevates 84.51\u00b0 Leader To Run AI Strategy / Fast Five Shorts\n## Channel: Omni Talk Retail\n### Transcript\n[0:02] Kroger has created a brand new executive role, chief data and AI officer and filled it by elevating Milan Mahadivan,\n[0:10] the president of its 8451 analytics subsidiary to lead the company's entire AI and data agenda going forward.\n[0:18] According to Grocery Dive, the appointment was announced on Kroger's fourth quarter earnings call by chairman Ron Sergeant. Mahadivven will continue",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "Walmart, Kroger, Home Depot, Others Accelerate Agentic AI Deployments | Path to Purchase Institute",
+          "url": "https://p2pi.com/walmart-kroger-home-depot-others-accelerate-agentic-ai-deployments",
+          "domain": "p2pi.com",
+          "snippet": "# Walmart, Kroger, Home Depot, Others Accelerate Agentic AI Deployments\nAt the center of the news is Gemini Enterprise for Customer Experience (CX), Google Cloud\u2019s new agentic solution designed to unify shopping and service into a single, continuous experience. Rather than responding to isolated prompts, the platform enables retailers to deploy AI agents that maintain context across touchpoints \u2014 from product discovery and cart-building to fulfillment and post-purchase support. [...] \n## Major Retailers Deploy 'Digital Brains'\nKroger unveiled an expanded",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Kroger Rings Up a New Data and AI Chief",
+          "url": "https://nationalcioreview.com?p=75360",
+          "domain": "nationalcioreview.com",
+          "snippet": "Kroger has appointed Milen Mahadevan to the newly created role of Chief Data and AI Officer, expanding his responsibilities as the retailer increases its focus on artificial intelligence across the business.\n\nMahadevan will continue serving as President and CEO of Kroger\u2019s data science and analytics subsidiary, 84.51\u00b0, while also overseeing the company\u2019s data and AI teams. In the role, he will work with business leaders to embed advanced AI capabilities into operations and customer engagement.",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Kroger names chief data and AI officer",
+          "url": "https://finance.yahoo.com/news/kroger-names-chief-data-ai-132017900.html",
+          "domain": "finance.yahoo.com",
+          "snippet": "# Kroger names chief data and AI officer\nThis story was originally published on CIO Dive. To receive daily news and insights, subscribe to our free daily CIO Dive newsletter.\n### Dive Brief:\n- Kroger this week created a chief data and AI officer role to lead advanced AI efforts across company operations, according to a company spokesperson. The company elevated Milen Mahadevan, president and CEO of retail data science company and [...] \n- Mahadevan's appointment emphasizes the priority Kroger is placing on AI and will \"ensure we have dedicated leadership",
+          "published_date": null
+        }
+      ]
+    },
+    {
+      "id": "8d41bac4-2da5-4143-b876-68eddd5af236",
+      "created_at": "2026-12-09T15:59:02Z",
+      "source_mode": "target_account",
+      "trigger_source": "batch_reprocess",
+      "company_name": "Home Depot",
+      "domain": "homedepot.com",
+      "contact_name": null,
+      "contact_email": null,
+      "contact_title": null,
+      "is_disqualified": false,
+      "disqualification_reason": null,
+      "sec_data": {
+        "matched": true,
+        "cik": "0000354950",
+        "official_name": "HOME DEPOT, INC.",
+        "ticker": "HD",
+        "sic_description": "Retail-Lumber & Other Building Materials Dealers",
+        "revenue_usd_billions": 164.68,
+        "revenue_usd_exact": 164683000000,
+        "revenue_period_end": "2026-02-01",
+        "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_10k_url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm",
+        "latest_10k_date": "2026-03-18",
+        "recent_filings": [
+          {
+            "form": "8-K",
+            "filing_date": "2026-11-17",
+            "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd-20261117.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "8-K",
+            "filing_date": "2026-11-17",
+            "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000182/hd-20261113.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "10-K",
+            "filing_date": "2026-03-18",
+            "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm",
+            "description": "10-K"
+          }
+        ],
+        "note": null
+      },
+      "estimated_revenue_usd_billions": 164.68,
+      "signals": [
+        {
+          "category": "financial_scale",
+          "title": "Annual Revenue Scale",
+          "evidence_snippet": "The Home Depot, Inc. reported revenue of 164.68 billion for the period ending 2026-02-01.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm",
+          "source_domain": "sec.gov",
+          "date": "2026-03-18",
+          "confidence": "high"
+        },
+        {
+          "category": "exec_trigger",
+          "title": "Appointment of Franziska Bell as EVP and CTO",
+          "evidence_snippet": "The Home Depot announced that Dr. Franziska Bell has been named executive vice president and chief technology officer, effective April 6, 2026, to lead the company's technology strategy and enterprise-wide integration of agentic AI and machine learning.",
+          "source_url": "https://seekingalpha.com/pr/20457545-the-home-depot-names-franziska-bell-evp-and-chief-technology-officer",
+          "source_domain": "seekingalpha.com",
+          "date": "2026-03-31",
+          "confidence": "high"
+        },
+        {
+          "category": "ai_initiative",
+          "title": "Launch of Agentic AI Tools with Google Cloud",
+          "evidence_snippet": "The Home Depot is deploying Google Cloud's Gemini models and Gemini Enterprise for Customer Experience to create a native AI-first experience for customers and associates.",
+          "source_url": "https://corporate.homedepot.com/news/partnerships/home-depot-and-google-cloud-launch-agentic-ai-tools-help-customers-and-associates",
+          "source_domain": "corporate.homedepot.com",
+          "date": null,
+          "confidence": "high"
+        },
+        {
+          "category": "gcp_cloud",
+          "title": "Strategic AI and Data Analytics Partnership with Google Cloud",
+          "evidence_snippet": "The Home Depot utilizes Google Cloud's comprehensive AI capabilities, including Vertex AI for model training and BigQuery for data analytics.",
+          "source_url": "https://aiexpert.network/case-study-the-home-depots-ai-journey-with-google-cloud",
+          "source_domain": "aiexpert.network",
+          "date": null,
+          "confidence": "high"
+        },
+        {
+          "category": "legacy_debt",
+          "title": "Modernization of IT Infrastructure with SAP",
+          "evidence_snippet": "The Home Depot is implementing retail merchandising and supply-chain-management software from SAP as part of its effort to modernize its IT infrastructure.",
+          "source_url": "https://www.informationweek.com/software-services/home-depot-looks-to-sap-as-it-modernizes",
+          "source_domain": "informationweek.com",
+          "date": null,
+          "confidence": "high"
+        }
+      ],
+      "executive_brief": {
+        "so_what": "Home Depot manages 164.68 billion in annual revenue while integrating agentic AI across its retail operations. Our AppMod.AI platform provides fixed-bid automated modernization to resolve legacy technical debt. This approach accelerates the infrastructure readiness required for your current SAP and Google Cloud initiatives.",
+        "why_now": "The appointment of Dr. Franziska Bell as CTO in April 2026 signals a shift toward rapid enterprise-wide AI integration. We provide the fixed-bid certainty needed to modernize legacy systems supporting these new agentic AI tools.",
+        "buying_committee_roles": [
+          "Chief Technology Officer",
+          "Chief Information Officer",
+          "VP of Enterprise Architecture",
+          "VP of Supply Chain Technology"
+        ],
+        "tailored_opener": "Dr. Bell, I am following your work on integrating agentic AI at Home Depot. I would like to share how our fixed-bid AppMod.AI approach accelerates the legacy modernization required to support your new Google Cloud initiatives."
+      },
+      "score_breakdown": {
+        "total_score": 100,
+        "tier": "Tier 1 (Priority)",
+        "routing_queue": "Enterprise AE + Presales Architect",
+        "recommended_play": "AppMod.AI \u2014 Fixed-Bid Legacy Modernization PoV",
+        "components": [
+          {
+            "key": "revenue_icp",
+            "label": "Revenue ICP Fit",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Verified $164.68B revenue ($50B+ Fortune 100 mega-enterprise scale)."
+          },
+          {
+            "key": "legacy_debt",
+            "label": "Legacy Debt / AppMod.AI",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Direct verified legacy modernization signal (1 cited) aligns with AppMod.AI."
+          },
+          {
+            "key": "gcp_ai",
+            "label": "GCP Cloud & AI",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Multi-signal Google Cloud + AI momentum (2 GCP, 3 AI verified)."
+          },
+          {
+            "key": "buying_trigger",
+            "label": "Buying Window / Exec",
+            "points": 25,
+            "max_points": 25,
+            "rationale": "Active CTO/CIO/AI leadership mandate + 2025/2026 transformation catalyst (1 leadership citations)."
+          }
+        ]
+      },
+      "hubspot_sync": {
+        "mode": "dry_run",
+        "company_action": "dry_run_upsert",
+        "hubspot_company_id": null,
+        "hubspot_company_url": null,
+        "contact_action": null,
+        "hubspot_contact_id": null,
+        "hubspot_contact_url": null,
+        "associated": false,
+        "properties_written": {
+          "name": "HOME DEPOT, INC.",
+          "domain": "homedepot.com",
+          "revops_icp_score": 100,
+          "revops_tier": "Tier 1 (Priority)",
+          "revops_recommended_play": "AppMod.AI \u2014 Fixed-Bid Legacy Modernization PoV",
+          "revops_signal_summary": "Home Depot manages 164.68 billion in annual revenue while integrating agentic AI across its retail operations. Our AppMod.AI platform provides fixed-bid automated modernization to resolve legacy technical debt. This approach accelerates the infrastructure readiness required for your current SAP and Google Cloud initiatives.",
+          "revops_buying_hook": "Dr. Bell, I am following your work on integrating agentic AI at Home Depot. I would like to share how our fixed-bid AppMod.AI approach accelerates the legacy modernization required to support your new Google Cloud initiatives.",
+          "revops_last_enriched_at": "2026-12-09T15:59:17Z",
+          "annualrevenue": "164683000000",
+          "industry": "RETAIL"
+        },
+        "contact_properties_written": {},
+        "synced_at": "2026-12-09T15:59:17Z",
+        "error": null
+      },
+      "slack_alert": {
+        "mode": "dry_run",
+        "sent": false,
+        "reason": "Delivered to #revops-account-alerts.",
+        "http_status": null,
+        "payload": null,
+        "sent_at": "2026-12-09T15:59:19Z"
+      },
+      "telemetry": {
+        "latency_ms": 18145,
+        "collector_latency_ms": 1069,
+        "llm_latency_ms": 14559,
+        "verified_citations_count": 5,
+        "dropped_unverified_count": 0,
+        "dropped_stale_count": 0,
+        "collected_urls_count": 17,
+        "prompt_tokens": 5090,
+        "output_tokens": 1003,
+        "total_tokens": 6093,
+        "gemini_cost_usd": 0.00091,
+        "tavily_cost_usd": 0.02,
+        "estimated_cost_usd": 0.02091,
+        "model_used": "gemini-3.1-flash-lite",
+        "fast_gated": false,
+        "cached": false
+      },
+      "collected_sources": [
+        {
+          "bucket": "exec_trigger",
+          "title": "Home Depot sets sights on AI with CTO appointment",
+          "url": "https://www.ciodive.com/news/home-depot-ai-cto-appointment/816390",
+          "domain": "ciodive.com",
+          "snippet": "# Don\u2019t miss tomorrow\u2019s tech industry news\n## People also ask\n*   Loading questions...\n*   IT Strategy\n*   Cloud\n*   Security\n*   Big Data\n*   AI\n*   Software\n*   Leadership\nAn article fromImage 9: site logo\n\n Dive Brief \n\n# Home Depot sets sights on AI with CTO appointment\n\nFranziska Bell will join the home improvement company to lead an AI-driven tech strategy that\u2019s focused on customer experience and operational efficiency.\n\n Published April 1, 2026 \n\nImage 10: Makenzie Holland's headshot\n\nMakenzie HollandSenior News Writer [...] \n## Dive Brief:\n*   T",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "Home Depot",
+          "url": "https://aiexpertnetwork.notion.site/Home-Depot-49b4c47b0a3e485fb47e6d4cfb0ae3cd",
+          "domain": "aiexpertnetwork.notion.site",
+          "snippet": "Skip to content\n\nGet Notion free\n\n# Home Depot\n\nIndustry\n\nRetail\n\nUse Case\n\nCX\n\nOperations\n\nInventory Management\n\nSupply Chain\n\nCustomer Service\n\nAnalytics\n\nSearch\n\nTechnology\n\nGCP\n\nML\n\nComputer Vision\n\nGenerative AI\n\nVertex AI\n\nBigQuery\n\nDate\n\nApril 13, 2024\n\n## The Home Depot\u2019s AI Journey with Google Cloud\n\nGo online to view this image [...] \n### Approach\nThe Home Depot has adopted a strategic approach by utilizing Google Cloud\u2019s comprehensive AI capabilities, including machine learning, computer vision, and generative AI. This involves the deployment ",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "The Home Depot and Google Cloud Launch Agentic AI Tools to Help Customers and Associates Bring Projects from \u2018How-to\u2019 to \u2018Done\u2019 | The Home Depot",
+          "url": "https://corporate.homedepot.com/news/partnerships/home-depot-and-google-cloud-launch-agentic-ai-tools-help-customers-and-associates",
+          "domain": "corporate.homedepot.com",
+          "snippet": "By deploying Google Cloud\u2019s Gemini models and Gemini Enterprise for Customer Experience (CX), the company is creating a native \"AI-first\" experience that is personalized, contextual and available wherever the customer is\u2014from the living room to the jobsite to the shelves.\n\nLooking ahead, these capabilities will expand beyond The Home Depot\u2019s own platforms as the company participates in new, agentic shopping experiences across AI Mode in Google Search and the Gemini app in the coming months. [...] Powered by Gemini Enterprise for CX, the approach is alrea",
+          "published_date": null
+        },
+        {
+          "bucket": "legacy_debt",
+          "title": "Home Depot Looks To SAP As It Modernizes | InformationWeek",
+          "url": "https://www.informationweek.com/software-services/home-depot-looks-to-sap-as-it-modernizes",
+          "domain": "informationweek.com",
+          "snippet": "# Home Depot Looks To SAP As It Modernizes\nRetailer wants the tools to become more information driven.\n\nPicture of Rick WhitingInformationWeek logo in a gray background | InformationWeek\n\nThe Home Depot will implement retail merchandising and supply-chain-management software from SAP as the next step in modernizing its IT infrastructure, an effort that has cost the nation's second-largest retailer $1 billion in the past three years. [...] Under an extensive deal with SAP, Home Depot will use the vendor's applications wherever possible, said Bill McDermot",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Home Depot Names Franziska Bell as CTO to Lead AI Integration - DTC Dispatch",
+          "url": "https://dtcdispatch.com/2026/04/03/home-depot-names-franziska-bell-as-cto-to-lead-ai-integration",
+          "domain": "dtcdispatch.com",
+          "snippet": "# Quick Facts\n- Home Depot named Franziska Bell as CTO to lead AI and technology strategy, starting April 6, 2026\n- Bell previously led AI transformation at Ford Motor Company and held executive roles at BP, Uber and Toyota\n- The appointment follows Home Depot\u2019s expansion of its Magic Apron AI suite and partnership with Google Cloud [...] \nHome Depot named Franziska Bell as its chief technology officer to lead the company\u2019s AI strategy and enterprise-wide integration of agentic AI and machine learning.\n\nBell will report to CEO Ted Decker and officially s",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "The Home Depot fuels their cloud journey by empowering employees with Google Cloud training | Google Cloud Blog",
+          "url": "https://cloud.google.com/blog/topics/training-certifications/the-home-depot-derived-key-business-insights-upskilling-bigquery",
+          "domain": "cloud.google.com",
+          "snippet": "# The Home Depot derived key business insights by upskilling on BigQuery\nTheir senior engineering principals teamed up with talent development stakeholders from THD\u2019s internal IT training team, OrangeMethod, and approached Google Cloud\u2019s Advanced Solutions Lab (ASL) to find the best means to upskill their top data engineers in ML and data solutions such as BigQuery and Vertex AI. THD team leaders had a desire to build a custom curriculum plan in collaboration with Google ML software engineers and SMEs. [...] The goal was to create deep-dive hands-on inst",
+          "published_date": null
+        },
+        {
+          "bucket": "ai_initiative",
+          "title": "The Home Depot Delivers Customer Store Phone Support Four Times Faster Using Google Cloud\u2019s Gemini Enterprise for Customer Experience | The Home Depot",
+          "url": "https://corporate.homedepot.com/news/company/home-depot-delivers-customer-store-phone-support-four-times-faster-using-google-clouds",
+          "domain": "corporate.homedepot.com",
+          "snippet": "# Search\n## Company News\n* The Home Depot is launching a new customer service AI voice agent phone system to provide faster support for customer calls to U.S. stores.\n* The AI agents can help with project assistance and answer questions in many languages, while always offering a direct path to Home Depot associates.\n* The system is built on Google Cloud\u2019s Gemini Enterprise for Customer Experience and powered by the latest Gemini conversational AI audio models. [...] \nTrained on The Home Depot\u2019s vast product catalog and orange-aproned knowledge, the syste",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Home Depot sets sights on AI with CTO appointment | Retail Dive",
+          "url": "https://www.retaildive.com/news/home-depot-ai-cto-appointment/816409",
+          "domain": "retaildive.com",
+          "snippet": "# Home Depot sets sights on AI with CTO appointment\n## Dive Brief:\n- The Home Depot namedFranziska Bell as its chief technology officer to lead the home improvement company\u2019s technology strategy and enterprise-wide integration of agentic AI and machine learning, according to a Tuesday announcement. Effective Monday, Bell will report to CEO Ted Decker, a spokesperson confirmed to sister publication CIO Dive. [...] \n## Dive Insight:\nIn Bell\u2019s role as CTO, she will focus on integrating agentic AI to create a \u201cseamless, interconnected and data-driven experie",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "Case Study: The Home Depot's AI Journey with Google Cloud - AIX | AI Expert Network",
+          "url": "https://aiexpert.network/case-study-the-home-depots-ai-journey-with-google-cloud",
+          "domain": "aiexpert.network",
+          "snippet": "# Case Study: The Home Depot\u2019s AI Journey with Google Cloud\n## Approach\nThe Home Depot has adopted a strategic approach by utilizing Google Cloud\u2019s comprehensive AI capabilities, including machine learning, computer vision, and generative AI. This involves the deployment of Vertex AI for advanced model training and BigQuery for data analytics to delve deeper into consumer preferences and streamline operational processes. [...] \n## Implementation\nThe company has also harnessed the power of Google Cloud\u2019s BigQuery for advanced data analytics, enabling The ",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Home Depot sets sights on AI with CTO appointment",
+          "url": "https://finance.yahoo.com/sectors/technology/articles/home-depot-sets-sights-ai-145542779.html",
+          "domain": "finance.yahoo.com",
+          "snippet": "# Home Depot sets sights on AI with CTO appointment\n## Dive Brief:\nFranziska Bell as its EVP and CTO to lead the home improvement company's technology strategy and enterprisewide integration of agentic AI and machine learning, according to a Tuesday announcement. Effective Monday, Bell will report to Ted Decker, chair, president and CEO of Home Depot, a spokesperson confirmed to CIO Dive.",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "New Way Now: The Home Depot is renovating DIY experiences with data and AI",
+          "url": "https://www.youtube.com/watch?v=zu1AeRPOx00",
+          "domain": "youtube.com",
+          "snippet": "# New Way Now: The Home Depot is renovating DIY experiences with data and AI\n## Channel: Google Cloud (verified)\n### Description\nChallenge: With many shopping journeys now taking place in the digital world, The Home Depot wanted to be able to deliver the same project expertise and customer experiences no matter where shoppers choose to start their DIY projects \u2014 whether that\u2019s online or in-store. \n\nSolution: Using Vertex AI, The Home Depot was able to quickly build and scale new AI-powered customer experience features, including a digital in-store naviga",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "The Home Depot Names Franziska Bell EVP and Chief Technology Officer (2026-03-31) | Seeking Alpha",
+          "url": "https://seekingalpha.com/pr/20457545-the-home-depot-names-franziska-bell-evp-and-chief-technology-officer",
+          "domain": "seekingalpha.com",
+          "snippet": "ATLANTA, March 31, 2026 /PRNewswire/ -- The Home Depot (HD)\u00ae, the world's largest home improvement retailer, today announced that Dr. Franziska \"Fran\" Bell has been named executive vice president (EVP) and chief technology officer (CTO), effective April 6. As CTO, she will lead the strategy, development and alignment of technology, product management, data and artificial intelligence (AI) for The Home Depot.",
+          "published_date": null
+        },
+        {
+          "bucket": "gcp_cloud",
+          "title": "The Home Depot | Cloud Migration | Slalom JP",
+          "url": "https://www.slalom.com/jp/en/customer-stories/the-home-depot-blacklocus",
+          "domain": "slalom.com",
+          "snippet": "# Building the future of retail with BlackLocus\n## At a glance\nThe project team was highly engaged with The Home Depot and BlackLocus\u2014even from the earliest days. \u201cThe team provided the technical guidance that we were really hoping for,\u201d adds Troy.\n\nTogether, the team tackled over 40 projects, from data ingestion to matching and recommendation engines.\n\nSlalom and BlackLocus decided to use Google Kubernetes Engine to keep the environments reliable and scalable, and used BigQuery, Vertex AI, cloud storage, and Cloud SQL Server as well. [...] Vertex AI is ",
+          "published_date": null
+        },
+        {
+          "bucket": "exec_trigger",
+          "title": "Home Depot names new EVP and CTO - diyinternational",
+          "url": "https://www.diyinternational.com/content/news/2026/04/02/plus/home-depot-names-new-evp-and-cto.html",
+          "domain": "diyinternational.com",
+          "snippet": "diy plus\n\n## To drive AI integration\n\n# Home Depot names new EVP and CTO\n\n(Source: The Home Depot)\n\nThe Home Depot, the world's largest home improvement retailer, has named Dr. Franziska \"Fran\" Bell as executive vice president (EVP) and chief technology officer (CTO), effective April 6. As CTO, she will lead the strategy, development and alignment of technology, product management, data and artificial intelligence (AI) for Home Depot, the company stated in a press release.",
+          "published_date": null
+        }
+      ]
+    }
+  ]
+}
